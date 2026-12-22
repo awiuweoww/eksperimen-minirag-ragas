@@ -1,0 +1,62 @@
+[
+  {
+    "dokumen": "PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016",
+    "sumber_content_list": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Ekstraksi_mineru/hasil/PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016/content_list.json",
+    "folder_hasil": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Chunking_universal/hasil/PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016",
+    "jumlah_chunk": 10,
+    "rata_rata_token": 373.6,
+    "maks_token": 439,
+    "verify_passed": true,
+    "durasi_detik": 0.082
+  },
+  {
+    "dokumen": "PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005",
+    "sumber_content_list": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Ekstraksi_mineru/hasil/PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005/content_list.json",
+    "folder_hasil": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Chunking_universal/hasil/PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005",
+    "jumlah_chunk": 21,
+    "rata_rata_token": 410.5,
+    "maks_token": 437,
+    "verify_passed": true,
+    "durasi_detik": 0.047
+  },
+  {
+    "dokumen": "UU_Darurat_12_Tahun_1951",
+    "sumber_content_list": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Ekstraksi_mineru/hasil/UU_Darurat_12_Tahun_1951/content_list.json",
+    "folder_hasil": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Chunking_universal/hasil/UU_Darurat_12_Tahun_1951",
+    "jumlah_chunk": 6,
+    "rata_rata_token": 378.7,
+    "maks_token": 436,
+    "verify_passed": true,
+    "durasi_detik": 0.018
+  },
+  {
+    "dokumen": "UU_Nomor_1_Tahun_2023",
+    "sumber_content_list": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Ekstraksi_mineru/hasil/UU_Nomor_1_Tahun_2023/content_list.json",
+    "folder_hasil": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Chunking_universal/hasil/UU_Nomor_1_Tahun_2023",
+    "jumlah_chunk": 446,
+    "rata_rata_token": 406.2,
+    "maks_token": 450,
+    "verify_passed": true,
+    "durasi_detik": 1.252
+  },
+  {
+    "dokumen": "UU_Nomor_31_Tahun_2004",
+    "sumber_content_list": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Ekstraksi_mineru/hasil/UU_Nomor_31_Tahun_2004/content_list.json",
+    "folder_hasil": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Chunking_universal/hasil/UU_Nomor_31_Tahun_2004",
+    "jumlah_chunk": 96,
+    "rata_rata_token": 408.2,
+    "maks_token": 489,
+    "verify_passed": true,
+    "durasi_detik": 0.205
+  },
+  {
+    "dokumen": "UU_Nomor_45_Tahun_2009",
+    "sumber_content_list": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Ekstraksi_mineru/hasil/UU_Nomor_45_Tahun_2009/content_list.json",
+    "folder_hasil": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Chunking_universal/hasil/UU_Nomor_45_Tahun_2009",
+    "jumlah_chunk": 66,
+    "rata_rata_token": 409.0,
+    "maks_token": 446,
+    "verify_passed": true,
+    "durasi_detik": 0.142
+  }
+]

@@ -1,0 +1,1625 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.1.7"
+    },
+    "document": {
+      "authors": [
+        "SJDI"
+      ],
+      "languages": [
+        "en-GB"
+      ],
+      "created_at": "2017-01-03T11:51:22+07:00",
+      "modified_at": "2017-01-03T11:51:22+07:00",
+      "creator_application": "Microsoft® Word 2016",
+      "producer_application": "Microsoft® Word 2016",
+      "page_count": 8,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 936.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612.0,
+          "height_pt": 936.0
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612.0,
+          "height_pt": 936.0
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612.0,
+          "height_pt": 936.0
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612.0,
+          "height_pt": 936.0
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612.0,
+          "height_pt": 936.0
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612.0,
+          "height_pt": 936.0
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 612.0,
+          "height_pt": 936.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.436,
+            0.022,
+            0.57,
+            0.116
+          ],
+          "content": []
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.129,
+            0.225,
+            0.889,
+            0.379
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PERATURAN MENTERI KELAUTAN DAN PERIKANAN REPUBLIK INDONESIA NOMOR 56/PERMEN-KP/2016 TENTANG LARANGAN PENANGKAPAN DAN/ATAU PENGELUARAN LOBSTER (Panulirus spp.), KEPITING (Scylla spp.), DAN RAJUNGAN (Portunus spp.) DARI WILAYAH NEGARA REPUBLIK INDONESIA"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.288,
+            0.406,
+            0.729,
+            0.422
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.197,
+            0.451,
+            0.819,
+            0.468
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "MENTERI KELAUTAN DAN PERIKANAN REPUBLIK INDONESIA,"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.314,
+            0.498,
+            0.907,
+            0.695
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "bahwa dalam rangka melaksanakan ketentuan Pasal 7 ayat (1) huruf q dan huruf t Undang-Undang Nomor 31 Tahun 2004 tentang Perikanan, sebagaimana telah diubah dengan Undang-Undang Nomor 45 Tahun 2009 tentang Perubahan atas Undang-Undang Nomor 31 Tahun 2004 tentang Perikanan, perlu mengatur larangan penangkapan dan pengeluaran Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.) dari Wilayah Negara Republik Indonesia;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.272,
+            0.7,
+            0.908,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b. bahwa dalam rangka menjaga keberadaan dan ketersediaan populasi sumber daya Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.), perlu mengatur kembali penangkapan Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.) sebagaimana diatur dalam Peraturan Menteri Kelautan dan Perikanan Nomor 1/PERMEN-KP/2015 tentang Penangkapan Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.);"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.501,
+            0.039,
+            0.518,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.271,
+            0.091,
+            0.908,
+            0.222
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a dan huruf b, perlu menetapkan Peraturan Menteri Kelautan dan Perikanan tentang Larangan Penangkapan dan Pengeluaran Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.) dari Wilayah Negara Republik Indonesia;"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.248,
+            0.219,
+            0.266
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mengingat"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.249,
+            0.248,
+            0.909,
+            0.447
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": ": 1. Undang-Undang Nomor 31 Tahun 2004 tentang Perikanan (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 118, Tambahan Lembaran Negara Republik Indonesia Nomor 4433), sebagaimana telah diubah dengan Undang-Undang Nomor 45 Tahun 2009 tentang Perubahan atas Undang-Undang Nomor 31 Tahun 2004 tentang Perikanan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 154, Tambahan Lembaran Negara Republik Indonesia Nomor 5073);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.272,
+            0.452,
+            0.909,
+            0.514
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Peraturan Presiden Nomor 7 Tahun 2015 tentang Organisasi Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 8);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.272,
+            0.519,
+            0.908,
+            0.582
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Peraturan Presiden Nomor 63 Tahun 2015 tentang Kementerian Kelautan dan Perikanan (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 111);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.272,
+            0.588,
+            0.909,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Keputusan Presiden Nomor 121/P Tahun 2014 tentang Pembentukan Kementerian dan Pengangkatan Menteri Kabinet Kerja Periode Tahun 2014-2019, sebagaimana telah beberapa kali diubah, terakhir dengan Keputusan Presiden Nomor 83/P Tahun 2015 tentang Penggantian Beberapa Menteri Negara Kabinet Kerja Periode Tahun 2014-2019;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.272,
+            0.745,
+            0.909,
+            0.831
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Peraturan Menteri Kelautan dan Perikanan Nomor 23/PERMEN-KP/2015 tentang Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan (Berita Negara Republik Indonesia Tahun 2015 Nomor 1227);"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.501,
+            0.039,
+            0.518,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.428,
+            0.09,
+            0.589,
+            0.106
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "MEMUTUSKAN:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.136,
+            0.238,
+            0.152
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Menetapkan"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.259,
+            0.135,
+            0.927,
+            0.242
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PERATURAN MENTERI KELAUTAN DAN PERIKANAN TENTANG LARANGAN PENANGKAPAN DAN/ATAU PENGELUARAN LOBSTER (Panulirus spp.), KEPITING (Scylla spp.), DAN RAJUNGAN (Portunus spp.) DARI WILAYAH NEGARA REPUBLIK INDONESIA."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.551,
+            0.248,
+            0.628,
+            0.264
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pasal 1"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.273,
+            0.272,
+            0.794,
+            0.288
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dalam Peraturan Menteri ini yang dimaksud dengan:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.274,
+            0.294,
+            0.858,
+            0.311
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Setiap orang adalah orang perseorangan atau korporasi."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.273,
+            0.317,
+            0.908,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Korporasi adalah kumpulan orang dan/atau kekayaan yang terorganisasi baik merupakan badan hukum maupun bukan badan hukum."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.273,
+            0.384,
+            0.907,
+            0.424
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Menteri adalah Menteri yang menyelenggarakan urusan pemerintahan di bidang perikanan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.273,
+            0.429,
+            0.908,
+            0.47
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Direktur Jenderal adalah Direktur Jenderal yang melaksanakan tugas teknis di bidang perikanan tangkap."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.551,
+            0.481,
+            0.631,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pasal 2"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.272,
+            0.503,
+            0.908,
+            0.588
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Penangkapan dan/atau Pengeluaran Lobster (Panulirus spp.), dengan Harmonized System Code 0306.21.10.00 atau 0306.21.20.00, dari wilayah Negara Republik Indonesia hanya dapat dilakukan dengan ketentuan:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.273,
+            0.594,
+            0.64,
+            0.61
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a. tidak dalam kondisi bertelur; dan"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.273,
+            0.617,
+            0.908,
+            0.656
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b. ukuran panjang karapas diatas 8 (delapan) cm atau berat diatas 200 (dua ratus) gram per ekor."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.551,
+            0.668,
+            0.629,
+            0.683
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pasal 3"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.272,
+            0.69,
+            0.907,
+            0.775
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Penangkapan dan/atau Pengeluaran Kepiting (Scylla spp.), dengan Harmonized System Code 0306.24.10.00, dari wilayah Negara Republik Indonesia hanya dapat dilakukan dengan ketentuan:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.272,
+            0.781,
+            0.908,
+            0.889
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a. penangkapan dan/atau pengeluaran pada tanggal 15 Desember sampai dengan tanggal 5 Februari baik dalam kondisi bertelur maupun tidak bertelur dan dengan ukuran lebar karapas diatas 15 (lima belas) cm atau berat diatas 200 (dua ratus) gram per ekor;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.272,
+            0.894,
+            0.909,
+            0.933
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b. penangkapan dan/atau pengeluaran pada tanggal 6 Februari sampai tanggal 14 Desember dalam kondisi tidak"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.5,
+            0.04,
+            0.518,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.307,
+            0.091,
+            0.906,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "bertelur dengan ukuran lebar karapas diatas 15 (lima belas) cm atau berat diatas 200 (dua ratus) gram per ekor;"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.272,
+            0.137,
+            0.908,
+            0.266
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c. pengeluaran pada tanggal 15 Desember sampai dengan tanggal 5 Februari baik dalam kondisi bertelur maupun tidak bertelur dan dengan ukuran lebar karapas diatas 15 (lima belas) cm atau berat diatas 200 (dua ratus) gram per ekor yang berasal dari hasil budidaya yang dibuktikan dengan Surat Keterangan Asal; atau"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.273,
+            0.272,
+            0.909,
+            0.379
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d. pengeluaran pada tanggal 6 Februari sampai tanggal 14 Desember dalam kondisi tidak bertelur dengan ukuran lebar karapas diatas 15 (lima belas) cm atau berat diatas 200 (dua ratus) gram per ekor yang berasal dari hasil budidaya yang dibuktikan dengan Surat Keterangan Asal."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.551,
+            0.391,
+            0.629,
+            0.405
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pasal 4"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.273,
+            0.413,
+            0.908,
+            0.543
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(1) Penangkapan dan/atau Pengeluaran Rajungan (Portunus spp.), dengan Harmonized System Code 0306.29.10.00, dari wilayah Negara Republik Indonesia hanya dapat dilakukan dalam kondisi tidak bertelur dan ukuran lebar karapas diatas 10 (sepuluh) cm atau berat diatas 60 (enam puluh) gram per ekor."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.274,
+            0.548,
+            0.909,
+            0.702
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(2) Pengeluaran Rajungan (Portunus spp.), dengan Harmonized System Code 0306.29.10.00, dari wilayah Negara Republik Indonesia hanya dapat dilakukan dalam kondisi tidak bertelur dan ukuran lebar karapas diatas 10 (sepuluh) cm atau berat diatas 60 (enam puluh) gram per ekor yang berasal dari hasil budidaya yang dibuktikan dengan Surat Keterangan Asal."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.551,
+            0.713,
+            0.629,
+            0.728
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pasal 5"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.272,
+            0.736,
+            0.908,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ketentuan penangkapan dan/atau pengeluaran sebagaimana dimaksud dalam Pasal 2, Pasal 3, dan Pasal 4 dikecualikan bagi penangkapan dan/atau pengeluaran Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.) untuk kepentingan pendidikan, penelitian, dan pengembangan."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.551,
+            0.855,
+            0.629,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pasal 6"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.272,
+            0.878,
+            0.908,
+            0.962
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cara Pengukuran Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.), sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Menteri ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.501,
+            0.039,
+            0.518,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.55,
+            0.09,
+            0.631,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pasal 7"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.273,
+            0.112,
+            0.905,
+            0.131
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(1) Setiap orang dilarang menjual benih lobster untuk budidaya."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.273,
+            0.135,
+            0.906,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(2) Setiap orang yang menangkap Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.) wajib:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.306,
+            0.181,
+            0.909,
+            0.267
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a. melepaskan Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.) yang tidak sesuai dengan ketentuan sebagaimana dimaksud dalam Pasal 2, Pasal 3, dan Pasal 4, jika masih dalam keadaan hidup;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.307,
+            0.271,
+            0.909,
+            0.425
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b. melakukan pencatatan Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.) yang tidak sesuai dengan ketentuan sebagaimana dimaksud dalam Pasal 2, Pasal 3, dan Pasal 4, yang tertangkap dalam keadaan mati dan melaporkan kepada Direktur Jenderal melalui kepala pelabuhan pangkalan sebagaimana tercantum dalam Surat Izin Penangkapan Ikan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.273,
+            0.429,
+            0.908,
+            0.538
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(3) Setiap orang yang mengeluarkan Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.) dalam kondisi yang tidak sesuai dengan ketentuan sebagaimana dimaksud dalam Pasal 2, Pasal 3, dan Pasal 4, dikenakan sanksi sesuai ketentuan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.551,
+            0.548,
+            0.63,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pasal 8"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.273,
+            0.571,
+            0.908,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(1) Pengawasan terhadap penangkapan Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.) dilakukan oleh Direktorat Jenderal yang mempunyai tugas teknis di bidang pengawasan sumber daya kelautan dan perikanan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.273,
+            0.684,
+            0.909,
+            0.838
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(2) Pengawasan terhadap Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.) ke/dari dan di tempat penampungan atau pengumpul di luar tempat pemasukan dan/atau pengeluaran dilakukan oleh Direktorat Jenderal yang mempunyai tugas teknis di bidang pengawasan sumber daya kelautan dan perikanan dengan berkoordinasi dengan petugas karantina."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.274,
+            0.842,
+            0.909,
+            0.927
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(3) Pengawasan komoditas Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.) ditempat pemasukan dan/atau pengeluaran dilakukan oleh petugas karantina."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.501,
+            0.04,
+            0.519,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.551,
+            0.09,
+            0.629,
+            0.106
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pasal 9"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.272,
+            0.113,
+            0.908,
+            0.221
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Kelautan dan Perikanan Nomor 1/PERMEN-KP/2015 tentang Penangkapan Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.) dicabut dan dinyatakan tidak berlaku."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.545,
+            0.248,
+            0.635,
+            0.264
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pasal 10"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.274,
+            0.271,
+            0.897,
+            0.288
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Peraturan Menteri ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.272,
+            0.317,
+            0.906,
+            0.379
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.493,
+            0.399,
+            0.714,
+            0.416
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ditetapkan di Jakarta"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.493,
+            0.422,
+            0.813,
+            0.439
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "pada tanggal 23 Desember 2016"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.494,
+            0.451,
+            0.906,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "MENTERI KELAUTAN DAN PERIKANAN REPUBLIK INDONESIA,"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.642,
+            0.512,
+            0.679,
+            0.528
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ttd."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.602,
+            0.549,
+            0.798,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "SUSI PUDJIASTUTI"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.572,
+            0.357,
+            0.589
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Diundangkan di Jakarta"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.111,
+            0.595,
+            0.431,
+            0.612
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "pada tanggal 27 Desember 2016"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.111,
+            0.64,
+            0.342,
+            0.655
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "DIREKTUR JENDERAL"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.111,
+            0.662,
+            0.503,
+            0.678
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PERATURAN PERUNDANG-UNDANGAN"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.112,
+            0.685,
+            0.618,
+            0.701
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.112,
+            0.708,
+            0.348,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REPUBLIK INDONESIA,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.112,
+            0.746,
+            0.151,
+            0.761
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ttd."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.111,
+            0.775,
+            0.361,
+            0.791
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WIDODO EKATJAHJANA"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.111,
+            0.82,
+            0.786,
+            0.868
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BERITA NEGARA REPUBLIK INDONESIA TAHUN 2016 NOMOR 1999 Salinan sesuai dengan aslinya Kepala Biro Hukum dan Organisasi,"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 20,
+          "bbox": [
+            0.005,
+            0.869,
+            0.238,
+            0.997
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 20,
+              "bbox": [
+                0.005,
+                0.869,
+                0.238,
+                0.997
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.115,
+            0.944,
+            0.237,
+            0.959
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tini/Martini"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.501,
+            0.039,
+            0.518,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.47,
+            0.089,
+            0.906,
+            0.218
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "LAMPIRAN PERATURAN MENTERI KELAUTAN DAN PERIKANAN REPUBLIK INDONESIA NOMOR 56/PERMEN-KP/2016 TENTANG LARANGAN PENANGKAPAN DAN/ATAU PENGELUARAN LOBSTER (Panulirus spp.), KEPITING (Scylla spp.), DAN RAJUNGAN (Portunus spp.) DARI WILAYAH NEGARA REPUBLIK INDONESIA"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.192,
+            0.256,
+            0.862,
+            0.289
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cara Pengukuran Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.)"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.342,
+            0.3,
+            0.654,
+            0.433
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.342,
+                0.3,
+                0.654,
+                0.433
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 4,
+              "bbox": [
+                0.37,
+                0.45,
+                0.649,
+                0.467
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Gambar Pengukuran lobster"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.3,
+            0.534,
+            0.715,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.3,
+                0.534,
+                0.715,
+                0.716
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 6,
+              "bbox": [
+                0.363,
+                0.751,
+                0.656,
+                0.768
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Gambar Pengukuran Kepiting"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.501,
+            0.039,
+            0.518,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.35,
+            0.165,
+            0.669,
+            0.305
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.35,
+                0.165,
+                0.669,
+                0.305
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.356,
+            0.322,
+            0.662,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Gambar Pengukuran Rajungan"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 3,
+          "bbox": [
+            0.456,
+            0.363,
+            0.844,
+            0.397
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "MENTERI KELAUTAN DAN PERIKANAN REPUBLIK INDONESIA,"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.616,
+            0.427,
+            0.654,
+            0.441
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ttd."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.556,
+            0.472,
+            0.751,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "SUSI PUDJIASTUTI"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.134,
+            0.522,
+            0.508,
+            0.556
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Salinan sesuai dengan aslinya Kepala Biro Hukum dan Organisasi,"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.017,
+            0.556,
+            0.259,
+            0.691
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.017,
+                0.556,
+                0.259,
+                0.691
+              ],
+              "content": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

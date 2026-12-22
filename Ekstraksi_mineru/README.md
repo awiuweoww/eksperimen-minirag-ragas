@@ -19,10 +19,24 @@ Ekstraksi_mineru/
 
 ## Cara Menjalankan (HPC BRIN via SLURM)
 
-Masuk ke folder `proses/` lalu submit job:
+### Opsi A: Menggunakan Standby GPU A100 (`a100-long`) — Disarankan
+1. Submit job standby A100 dari root repo:
+   ```bash
+   sbatch run_cluster_a100.sbatch
+   ```
+2. Pantau status hingga `ST = R`:
+   ```bash
+   squeue -u $USER
+   ```
+3. Jalankan ekstraksi MinerU di dalam job yang sedang standby (ganti `<JOBID>`):
+   ```bash
+   srun --jobid=<JOBID> --overlap bash -c "source ~/miniconda3/etc/profile.d/conda.sh && conda activate minirag && python Ekstraksi_mineru/proses/extract_mineru.py"
+   ```
+
+### Opsi B: Job SLURM Sekali Jalan (`a100-short`)
 ```bash
 cd Ekstraksi_mineru/proses
 sbatch run_mineru_extract.sbatch
 ```
 
-*(Folder `logs/` sudah tersedia otomatis, dan dokumen yang sudah lengkap di `hasil/` seperti `UU_Nomor_31_Tahun_2004` dan `UU_Nomor_45_Tahun_2009` akan otomatis dilewati oleh `--skip-if-exists`.)*
+*(Folder `logs/` sudah tersedia otomatis, dan dokumen yang sudah lengkap di `hasil/` seperti `UU_Nomor_31_Tahun_2004` dan `UU_Nomor_45_Tahun_2009` akan otomatis dilewati.)*
