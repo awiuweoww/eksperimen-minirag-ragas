@@ -1,0 +1,1006 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d6" for="edge" attr.name="keywords" attr.type="string"/>
+<key id="d5" for="edge" attr.name="description" attr.type="string"/>
+<key id="d4" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d3" for="node" attr.name="entity_type" attr.type="string"/>
+<key id="d2" for="node" attr.name="entity_name" attr.type="string"/>
+<key id="d1" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d0" for="node" attr.name="description" attr.type="string"/>
+<graph edgedefault="undirected"><node id="permen kp nomor 56 tahun 2016">
+  <data key="d0">Peraturan Menteri Kelautan dan Perikanan Nomor 56 Tahun 2016 tentang Larangan Penangkapan dan/atau Pengeluaran Lobster, Kepiting, dan Rajungan dari Wilayah Negara Republik Indonesia.</data>
+  <data key="d1">doc_root:PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016</data>
+  <data key="d2">permen kp nomor 56 tahun 2016</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="uu nomor 31 tahun 2004">
+  <data key="d0">Undang-undang tentang Perikanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0002&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0003&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+  <data key="d2">uu nomor 31 tahun 2004</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="uu nomor 45 tahun 2009">
+  <data key="d0">Undang-undang tentang Perubahan atas UU Nomor 31 Tahun 2004 tentang Perikanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0002</data>
+  <data key="d2">uu nomor 45 tahun 2009</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="peraturan menteri kelautan dan perikanan nomor 56/permen-kp/2016">
+  <data key="d0">Peraturan Menteri yang mengatur larangan penangkapan dan pengeluaran Lobster, Kepiting, dan Rajungan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001</data>
+  <data key="d2">peraturan menteri kelautan dan perikanan nomor 56/permen-kp/2016</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="pasal 7 ayat (1) huruf q uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan dalam UU Perikanan yang menjadi dasar hukum larangan penangkapan dan pengeluaran komoditas tertentu.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001</data>
+  <data key="d2">pasal 7 ayat (1) huruf q uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 7 ayat (1) huruf t uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan dalam UU Perikanan yang menjadi dasar hukum larangan penangkapan dan pengeluaran komoditas tertentu.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001</data>
+  <data key="d2">pasal 7 ayat (1) huruf t uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="lobster">
+  <data key="d0">Komoditas laut spesies Panulirus spp. &lt;SEP&gt; Lobster (Panulirus spp.) dengan Harmonized System Code 0306.21.10.00 atau 0306.21.20.00. &lt;SEP&gt; Komoditas perikanan dengan nama ilmiah Panulirus spp.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+  <data key="d2">lobster</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="kepiting">
+  <data key="d0">Komoditas laut spesies Scylla spp. &lt;SEP&gt; Kepiting (Scylla spp.) dengan Harmonized System Code 0306.24.10.00. &lt;SEP&gt; Komoditas perikanan dengan nama ilmiah Scylla spp.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+  <data key="d2">kepiting</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="rajungan">
+  <data key="d0">Komoditas laut spesies Portunus spp. &lt;SEP&gt; Jenis biota laut dengan nama ilmiah Portunus spp. &lt;SEP&gt; Komoditas perikanan dengan nama ilmiah Portunus spp. dan Harmonized System Code 0306.29.10.00.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+  <data key="d2">rajungan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="wilayah negara republik indonesia">
+  <data key="d0">Wilayah kedaulatan Negara Republik Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0002&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+  <data key="d2">wilayah negara republik indonesia</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="larangan penangkapan dan pengeluaran">
+  <data key="d0">Larangan untuk menangkap dan mengeluarkan Lobster, Kepiting, dan Rajungan dari wilayah Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001</data>
+  <data key="d2">larangan penangkapan dan pengeluaran</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="menteri kelautan dan perikanan republik indonesia">
+  <data key="d0">Pejabat yang menetapkan Peraturan Menteri. &lt;SEP&gt; Jabatan pejabat yang menetapkan Peraturan Menteri.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+  <data key="d2">menteri kelautan dan perikanan republik indonesia</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="peraturan menteri kelautan dan perikanan nomor 1/permen-kp/2015">
+  <data key="d0">Peraturan Menteri tentang Penangkapan Lobster (Panulirus spp.), Kepiting (Scylla spp.), dan Rajungan (Portunus spp.). &lt;SEP&gt; Peraturan Menteri yang dicabut dan dinyatakan tidak berlaku.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0002&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+  <data key="d2">peraturan menteri kelautan dan perikanan nomor 1/permen-kp/2015</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="lobster (panulirus spp.)">
+  <data key="d0">Salah satu jenis sumber daya perikanan yang dilindungi. &lt;SEP&gt; Jenis komoditas perikanan yang termasuk dalam objek pengaturan. &lt;SEP&gt; Komoditas perikanan jenis Lobster. &lt;SEP&gt; Jenis biota laut yang dilarang untuk ditangkap atau dikeluarkan dari wilayah Negara Republik Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0002&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+  <data key="d2">lobster (panulirus spp.)</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="kepiting (scylla spp.)">
+  <data key="d0">Salah satu jenis sumber daya perikanan yang dilindungi. &lt;SEP&gt; Jenis komoditas perikanan yang termasuk dalam objek pengaturan. &lt;SEP&gt; Komoditas perikanan jenis Kepiting. &lt;SEP&gt; Jenis biota laut yang dilarang untuk ditangkap atau dikeluarkan dari wilayah Negara Republik Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0002&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+  <data key="d2">kepiting (scylla spp.)</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="rajungan (portunus spp.)">
+  <data key="d0">Salah satu jenis sumber daya perikanan yang dilindungi. &lt;SEP&gt; Jenis komoditas perikanan yang termasuk dalam objek pengaturan. &lt;SEP&gt; Komoditas perikanan jenis Rajungan. &lt;SEP&gt; Jenis biota laut yang dilarang untuk ditangkap atau dikeluarkan dari wilayah Negara Republik Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0002&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+  <data key="d2">rajungan (portunus spp.)</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="perpres nomor 7 tahun 2015">
+  <data key="d0">Peraturan Presiden tentang Organisasi Kementerian Negara.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0003</data>
+  <data key="d2">perpres nomor 7 tahun 2015</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="perpres nomor 63 tahun 2015">
+  <data key="d0">Peraturan Presiden tentang Kementerian Kelautan dan Perikanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0003</data>
+  <data key="d2">perpres nomor 63 tahun 2015</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="keputusan presiden nomor 121/p tahun 2014">
+  <data key="d0">Keputusan Presiden tentang Pembentukan Kementerian dan Pengangkatan Menteri Kabinet Kerja Periode Tahun 2014-2019.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0003</data>
+  <data key="d2">keputusan presiden nomor 121/p tahun 2014</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="keputusan presiden nomor 83/p tahun 2015">
+  <data key="d0">Keputusan Presiden tentang Penggantian Beberapa Menteri Negara Kabinet Kerja Periode Tahun 2014-2019.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0003</data>
+  <data key="d2">keputusan presiden nomor 83/p tahun 2015</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="peraturan menteri kelautan dan perikanan nomor 23/permen-kp/2015">
+  <data key="d0">Peraturan Menteri tentang Organisasi dan Tata Kerja Kementerian Kelautan dan Perikanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0003</data>
+  <data key="d2">peraturan menteri kelautan dan perikanan nomor 23/permen-kp/2015</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="pasal 1 permen kp nomor 56 tahun 2016">
+  <data key="d0">Ketentuan definisi dalam Peraturan Menteri.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0003</data>
+  <data key="d2">pasal 1 permen kp nomor 56 tahun 2016</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="setiap orang">
+  <data key="d0">Orang perseorangan atau korporasi. &lt;SEP&gt; Subjek hukum yang dilarang menjual benih lobster. &lt;SEP&gt; Subjek hukum yang melakukan kegiatan penangkapan atau penjualan hasil perikanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0003&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+  <data key="d2">setiap orang</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="pasal 1 uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan definisi istilah dalam peraturan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+  <data key="d2">pasal 1 uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="korporasi">
+  <data key="d0">Kumpulan orang dan/atau kekayaan yang terorganisasi baik merupakan badan hukum maupun bukan badan hukum.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+  <data key="d2">korporasi</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="menteri">
+  <data key="d0">Menteri yang menyelenggarakan urusan pemerintahan di bidang perikanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+  <data key="d2">menteri</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="direktur jenderal">
+  <data key="d0">Direktur Jenderal yang melaksanakan tugas teknis di bidang perikanan tangkap. &lt;SEP&gt; Pejabat yang berwenang menerima laporan hasil tangkapan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+  <data key="d2">direktur jenderal</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="pasal 2 uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan syarat penangkapan dan/atau pengeluaran Lobster.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+  <data key="d2">pasal 2 uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="kewajiban syarat lobster">
+  <data key="d0">Syarat penangkapan Lobster: tidak bertelur dan ukuran karapas &gt;8 cm atau berat &gt;200 gram.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+  <data key="d2">kewajiban syarat lobster</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="pasal 3 uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan syarat penangkapan dan/atau pengeluaran Kepiting.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+  <data key="d2">pasal 3 uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="kewajiban syarat kepiting">
+  <data key="d0">Syarat penangkapan Kepiting berdasarkan tanggal dan ukuran.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+  <data key="d2">kewajiban syarat kepiting</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="pasal 3 huruf b uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan larangan penangkapan dan/atau pengeluaran rajungan pada periode tertentu.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+  <data key="d2">pasal 3 huruf b uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 3 huruf c uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan pengeluaran rajungan hasil budidaya pada periode tertentu.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+  <data key="d2">pasal 3 huruf c uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 3 huruf d uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan pengeluaran rajungan hasil budidaya pada periode tertentu dengan bukti surat keterangan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+  <data key="d2">pasal 3 huruf d uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 4 ayat (1) uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan standar ukuran dan kondisi penangkapan Rajungan. &lt;SEP&gt; Ketentuan syarat penangkapan dan pengeluaran Rajungan dari wilayah Negara Republik Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+  <data key="d2">pasal 4 ayat (1) uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="surat keterangan asal">
+  <data key="d0">Dokumen bukti bahwa rajungan berasal dari hasil budidaya. &lt;SEP&gt; Dokumen bukti asal barang hasil budidaya.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+  <data key="d2">surat keterangan asal</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="harmonized system code 0306.29.10.00">
+  <data key="d0">Kode klasifikasi internasional untuk Rajungan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+  <data key="d2">harmonized system code 0306.29.10.00</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="kewajiban penangkapan rajungan">
+  <data key="d0">Kewajiban melakukan penangkapan atau pengeluaran rajungan sesuai dengan ukuran dan kondisi yang ditentukan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+  <data key="d2">kewajiban penangkapan rajungan</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="pasal 4 ayat (2) uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan syarat pengeluaran Rajungan hasil budidaya dari wilayah Negara Republik Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+  <data key="d2">pasal 4 ayat (2) uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 5 uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan pengecualian penangkapan dan pengeluaran komoditas tertentu untuk kepentingan pendidikan, penelitian, dan pengembangan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+  <data key="d2">pasal 5 uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 6 uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan cara pengukuran komoditas perikanan. &lt;SEP&gt; Ketentuan mengenai cara pengukuran Lobster, Kepiting, dan Rajungan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+  <data key="d2">pasal 6 uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 7 ayat (1) uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan larangan menjual benih lobster untuk budidaya. &lt;SEP&gt; Larangan menjual benih lobster untuk budidaya.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+  <data key="d2">pasal 7 ayat (1) uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="negara republik indonesia">
+  <data key="d0">Wilayah kedaulatan tempat penangkapan dan pengeluaran ikan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+  <data key="d2">negara republik indonesia</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pendidikan, penelitian, dan pengembangan">
+  <data key="d0">Tujuan pengecualian ketentuan penangkapan dan pengeluaran komoditas.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+  <data key="d2">pendidikan, penelitian, dan pengembangan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="benih lobster">
+  <data key="d0">Bibit lobster yang dilarang untuk dijual untuk budidaya. &lt;SEP&gt; Lobster yang masih dalam tahap awal pertumbuhan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+  <data key="d2">benih lobster</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 7 ayat (2) uu nomor 31 tahun 2004">
+  <data key="d0">Kewajiban bagi setiap orang yang menangkap Lobster, Kepiting, dan Rajungan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+  <data key="d2">pasal 7 ayat (2) uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 7 ayat (3) uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan sanksi bagi pengeluaran Lobster, Kepiting, dan Rajungan yang tidak sesuai ketentuan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+  <data key="d2">pasal 7 ayat (3) uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="budidaya">
+  <data key="d0">Kegiatan memelihara dan membesarkan biota air.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+  <data key="d2">budidaya</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="kepala pelabuhan pangkalan">
+  <data key="d0">Pejabat yang menerima laporan melalui pelabuhan pangkalan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+  <data key="d2">kepala pelabuhan pangkalan</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="surat izin penangkapan ikan">
+  <data key="d0">Izin penangkapan ikan yang disingkat SIPI.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+  <data key="d2">surat izin penangkapan ikan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="dilarang menjual benih lobster untuk budidaya">
+  <data key="d0">Larangan bagi setiap orang untuk menjual benih lobster untuk tujuan budidaya.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+  <data key="d2">dilarang menjual benih lobster untuk budidaya</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="melepaskan lobster, kepiting, dan rajungan yang tidak sesuai ketentuan">
+  <data key="d0">Kewajiban melepaskan hasil tangkapan yang tidak sesuai ketentuan jika masih hidup.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+  <data key="d2">melepaskan lobster, kepiting, dan rajungan yang tidak sesuai ketentuan</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="melakukan pencatatan dan melaporkan hasil tangkapan">
+  <data key="d0">Kewajiban mencatat dan melaporkan hasil tangkapan yang mati kepada Direktur Jenderal.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+  <data key="d2">melakukan pencatatan dan melaporkan hasil tangkapan</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="dikenakan sanksi sesuai ketentuan peraturan perundang-undangan">
+  <data key="d0">Sanksi yang dikenakan atas pengeluaran hasil tangkapan yang tidak sesuai ketentuan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+  <data key="d2">dikenakan sanksi sesuai ketentuan peraturan perundang-undangan</data>
+  <data key="d3">sanksi</data>
+</node>
+<node id="pasal 8 ayat (1) uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan pengawasan penangkapan Lobster, Kepiting, dan Rajungan oleh Direktorat Jenderal.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+  <data key="d2">pasal 8 ayat (1) uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 8 ayat (2) uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan pengawasan di tempat penampungan atau pengumpul di luar tempat pemasukan dan/atau pengeluaran.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+  <data key="d2">pasal 8 ayat (2) uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 8 ayat (3) uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan pengawasan di tempat pemasukan dan/atau pengeluaran oleh petugas karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+  <data key="d2">pasal 8 ayat (3) uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 9 uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan pencabutan Peraturan Menteri Kelautan dan Perikanan Nomor 1/PERMEN-KP/2015.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+  <data key="d2">pasal 9 uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 10 uu nomor 31 tahun 2004">
+  <data key="d0">Ketentuan mulai berlakunya peraturan dan pengundangan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+  <data key="d2">pasal 10 uu nomor 31 tahun 2004</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="petugas karantina">
+  <data key="d0">Petugas yang berwenang melakukan pengawasan di tempat pemasukan dan/atau pengeluaran.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+  <data key="d2">petugas karantina</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="tempat penampungan atau pengumpul">
+  <data key="d0">Lokasi penyimpanan atau pengumpulan komoditas di luar tempat pemasukan dan/atau pengeluaran.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+  <data key="d2">tempat penampungan atau pengumpul</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="tempat pemasukan dan/atau pengeluaran">
+  <data key="d0">Lokasi masuk atau keluarnya komoditas.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+  <data key="d2">tempat pemasukan dan/atau pengeluaran</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="berita negara republik indonesia">
+  <data key="d0">Media resmi untuk pengundangan peraturan. &lt;SEP&gt; Media publikasi resmi untuk pengundangan peraturan perundang-undangan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+  <data key="d2">berita negara republik indonesia</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="peraturan menteri kelautan dan perikanan republik indonesia nomor 56/permen-kp/2016">
+  <data key="d0">Peraturan Menteri yang mengatur larangan penangkapan dan/atau pengeluaran lobster, kepiting, dan rajungan dari wilayah Negara Republik Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+  <data key="d2">peraturan menteri kelautan dan perikanan republik indonesia nomor 56/permen-kp/2016</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="pasal 10 permen kp nomor 56 tahun 2016">
+  <data key="d0">Ketentuan mengenai pengundangan Peraturan Menteri.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+  <data key="d2">pasal 10 permen kp nomor 56 tahun 2016</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="direktur jenderal peraturan perundang-undangan">
+  <data key="d0">Jabatan pejabat di Kementerian Hukum dan Hak Asasi Manusia yang mengundangkan peraturan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+  <data key="d2">direktur jenderal peraturan perundang-undangan</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="kementerian hukum dan hak asasi manusia">
+  <data key="d0">Lembaga pemerintah yang mengundangkan peraturan perundang-undangan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+  <data key="d2">kementerian hukum dan hak asasi manusia</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="pasal 6 permen kp nomor 56 tahun 2016">
+  <data key="d0">Pasal dalam struktur peraturan permen kp nomor 56 tahun 2016</data>
+  <data key="d1">legal_anchoring</data>
+  <data key="d2">pasal 6 permen kp nomor 56 tahun 2016</data>
+  <data key="d3">struktur</data>
+</node>
+<edge source="permen kp nomor 56 tahun 2016" target="perpres nomor 7 tahun 2015">
+  <data key="d4">7.0</data>
+  <data key="d5">Ketentuan materi muatan dalam Pembukaan &amp; Konsiderans</data>
+  <data key="d6">muatan regulasi</data>
+  <data key="d7">flat_anchoring</data>
+</edge>
+<edge source="permen kp nomor 56 tahun 2016" target="perpres nomor 63 tahun 2015">
+  <data key="d4">7.0</data>
+  <data key="d5">Ketentuan materi muatan dalam Pembukaan &amp; Konsiderans</data>
+  <data key="d6">muatan regulasi</data>
+  <data key="d7">flat_anchoring</data>
+</edge>
+<edge source="permen kp nomor 56 tahun 2016" target="peraturan menteri kelautan dan perikanan nomor 23/permen-kp/2015">
+  <data key="d4">7.0</data>
+  <data key="d5">Ketentuan materi muatan dalam Pembukaan &amp; Konsiderans</data>
+  <data key="d6">muatan regulasi</data>
+  <data key="d7">flat_anchoring</data>
+</edge>
+<edge source="permen kp nomor 56 tahun 2016" target="pasal 6 permen kp nomor 56 tahun 2016">
+  <data key="d4">10.0</data>
+  <data key="d5">permen kp nomor 56 tahun 2016 memuat ketentuan pasal 6 permen kp nomor 56 tahun 2016</data>
+  <data key="d6">struktur peraturan</data>
+  <data key="d7">legal_anchoring</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="uu nomor 45 tahun 2009">
+  <data key="d4">11.0</data>
+  <data key="d5">UU Nomor 45 Tahun 2009 mengubah UU Nomor 31 Tahun 2004.</data>
+  <data key="d6">perubahan peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="lobster (panulirus spp.)">
+  <data key="d4">8.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 mengatur sumber daya Lobster.</data>
+  <data key="d6">pengaturan sumber daya</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0002</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="kepiting (scylla spp.)">
+  <data key="d4">8.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 mengatur sumber daya Kepiting.</data>
+  <data key="d6">pengaturan sumber daya</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0002</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="rajungan (portunus spp.)">
+  <data key="d4">8.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 mengatur sumber daya Rajungan.</data>
+  <data key="d6">pengaturan sumber daya</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0002</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 1 uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 1.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 2 uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 2.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 3 uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 3.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 3 huruf b uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 3 huruf b.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 3 huruf c uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 3 huruf c.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 3 huruf d uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 3 huruf d.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 4 ayat (1) uu nomor 31 tahun 2004">
+  <data key="d4">11.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 4 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 4 ayat (2) uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 4 ayat (2).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 5 uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 5.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 6 uu nomor 31 tahun 2004">
+  <data key="d4">11.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 6.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 7 ayat (1) uu nomor 31 tahun 2004">
+  <data key="d4">11.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 7 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 7 ayat (2) uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 7 ayat (2).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 7 ayat (3) uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 7 ayat (3).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 8 ayat (1) uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 8 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 8 ayat (2) uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 8 ayat (2).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 8 ayat (3) uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 8 ayat (3).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 9 uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 9.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+</edge>
+<edge source="uu nomor 31 tahun 2004" target="pasal 10 uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 31 Tahun 2004 memuat Pasal 10.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+</edge>
+<edge source="peraturan menteri kelautan dan perikanan nomor 56/permen-kp/2016" target="pasal 7 ayat (1) huruf q uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">Peraturan Menteri dibuat untuk melaksanakan ketentuan Pasal 7 ayat (1) huruf q UU Nomor 31 Tahun 2004.</data>
+  <data key="d6">dasar hukum pelaksanaan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001</data>
+</edge>
+<edge source="peraturan menteri kelautan dan perikanan nomor 56/permen-kp/2016" target="pasal 7 ayat (1) huruf t uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">Peraturan Menteri dibuat untuk melaksanakan ketentuan Pasal 7 ayat (1) huruf t UU Nomor 31 Tahun 2004.</data>
+  <data key="d6">dasar hukum pelaksanaan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001</data>
+</edge>
+<edge source="peraturan menteri kelautan dan perikanan nomor 56/permen-kp/2016" target="larangan penangkapan dan pengeluaran">
+  <data key="d4">10.0</data>
+  <data key="d5">Peraturan Menteri mengatur larangan penangkapan dan pengeluaran.</data>
+  <data key="d6">pengaturan kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001</data>
+</edge>
+<edge source="peraturan menteri kelautan dan perikanan nomor 56/permen-kp/2016" target="menteri kelautan dan perikanan republik indonesia">
+  <data key="d4">10.0</data>
+  <data key="d5">Menteri menetapkan Peraturan Menteri.</data>
+  <data key="d6">otoritas pengeluaran</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001</data>
+</edge>
+<edge source="lobster" target="larangan penangkapan dan pengeluaran">
+  <data key="d4">9.0</data>
+  <data key="d5">Larangan berlaku untuk Lobster.</data>
+  <data key="d6">objek larangan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001</data>
+</edge>
+<edge source="lobster" target="pasal 2 uu nomor 31 tahun 2004">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 2 mengatur ketentuan Lobster.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+</edge>
+<edge source="lobster" target="pasal 5 uu nomor 31 tahun 2004">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 5 mengecualikan Lobster dari ketentuan penangkapan.</data>
+  <data key="d6">pengecualian</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="lobster" target="pasal 6 uu nomor 31 tahun 2004">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 6 mengatur cara pengukuran Lobster.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="kepiting" target="larangan penangkapan dan pengeluaran">
+  <data key="d4">9.0</data>
+  <data key="d5">Larangan berlaku untuk Kepiting.</data>
+  <data key="d6">objek larangan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001</data>
+</edge>
+<edge source="kepiting" target="pasal 3 uu nomor 31 tahun 2004">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 3 mengatur ketentuan Kepiting.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+</edge>
+<edge source="kepiting" target="pasal 5 uu nomor 31 tahun 2004">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 5 mengecualikan Kepiting dari ketentuan penangkapan.</data>
+  <data key="d6">pengecualian</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="kepiting" target="pasal 6 uu nomor 31 tahun 2004">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 6 mengatur cara pengukuran Kepiting.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="rajungan" target="larangan penangkapan dan pengeluaran">
+  <data key="d4">9.0</data>
+  <data key="d5">Larangan berlaku untuk Rajungan.</data>
+  <data key="d6">objek larangan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001</data>
+</edge>
+<edge source="rajungan" target="pasal 4 ayat (1) uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 4 ayat (1) mengatur ketentuan penangkapan Rajungan.</data>
+  <data key="d6">pengaturan objek</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+</edge>
+<edge source="rajungan" target="kewajiban penangkapan rajungan">
+  <data key="d4">8.0</data>
+  <data key="d5">Kewajiban penangkapan berlaku untuk objek Rajungan.</data>
+  <data key="d6">subjek kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+</edge>
+<edge source="rajungan" target="pasal 4 ayat (2) uu nomor 31 tahun 2004">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 4 ayat (2) mengatur pengeluaran Rajungan.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="rajungan" target="pasal 5 uu nomor 31 tahun 2004">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 5 mengecualikan Rajungan dari ketentuan penangkapan.</data>
+  <data key="d6">pengecualian</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="rajungan" target="pasal 6 uu nomor 31 tahun 2004">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 6 mengatur cara pengukuran Rajungan.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="wilayah negara republik indonesia" target="larangan penangkapan dan pengeluaran">
+  <data key="d4">9.0</data>
+  <data key="d5">Larangan berlaku di Wilayah Negara Republik Indonesia.</data>
+  <data key="d6">wilayah berlaku</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0001</data>
+</edge>
+<edge source="wilayah negara republik indonesia" target="pasal 4 ayat (1) uu nomor 31 tahun 2004">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 4 ayat (1) mengatur penangkapan di wilayah Negara Republik Indonesia.</data>
+  <data key="d6">wilayah berlaku</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+</edge>
+<edge source="wilayah negara republik indonesia" target="lobster (panulirus spp.)">
+  <data key="d4">9.0</data>
+  <data key="d5">Lobster dilarang dikeluarkan dari Wilayah Negara Republik Indonesia.</data>
+  <data key="d6">wilayah berlaku</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+</edge>
+<edge source="wilayah negara republik indonesia" target="kepiting (scylla spp.)">
+  <data key="d4">9.0</data>
+  <data key="d5">Kepiting dilarang dikeluarkan dari Wilayah Negara Republik Indonesia.</data>
+  <data key="d6">wilayah berlaku</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+</edge>
+<edge source="wilayah negara republik indonesia" target="rajungan (portunus spp.)">
+  <data key="d4">9.0</data>
+  <data key="d5">Rajungan dilarang dikeluarkan dari Wilayah Negara Republik Indonesia.</data>
+  <data key="d6">wilayah berlaku</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+</edge>
+<edge source="menteri kelautan dan perikanan republik indonesia" target="peraturan menteri kelautan dan perikanan republik indonesia nomor 56/permen-kp/2016">
+  <data key="d4">10.0</data>
+  <data key="d5">Menteri Kelautan dan Perikanan menetapkan Peraturan Menteri.</data>
+  <data key="d6">penetapan peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+</edge>
+<edge source="peraturan menteri kelautan dan perikanan nomor 1/permen-kp/2015" target="lobster (panulirus spp.)">
+  <data key="d4">9.0</data>
+  <data key="d5">Peraturan Menteri mengatur penangkapan Lobster.</data>
+  <data key="d6">pengaturan teknis</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0002</data>
+</edge>
+<edge source="peraturan menteri kelautan dan perikanan nomor 1/permen-kp/2015" target="kepiting (scylla spp.)">
+  <data key="d4">9.0</data>
+  <data key="d5">Peraturan Menteri mengatur penangkapan Kepiting.</data>
+  <data key="d6">pengaturan teknis</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0002</data>
+</edge>
+<edge source="peraturan menteri kelautan dan perikanan nomor 1/permen-kp/2015" target="rajungan (portunus spp.)">
+  <data key="d4">9.0</data>
+  <data key="d5">Peraturan Menteri mengatur penangkapan Rajungan.</data>
+  <data key="d6">pengaturan teknis</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0002</data>
+</edge>
+<edge source="peraturan menteri kelautan dan perikanan nomor 1/permen-kp/2015" target="pasal 9 uu nomor 31 tahun 2004">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 9 mencabut Peraturan Menteri Kelautan dan Perikanan Nomor 1/PERMEN-KP/2015.</data>
+  <data key="d6">pencabutan peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+</edge>
+<edge source="lobster (panulirus spp.)" target="pasal 7 ayat (2) uu nomor 31 tahun 2004">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 7 ayat (2) mengatur kewajiban terkait Lobster (Panulirus spp.).</data>
+  <data key="d6">objek kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+</edge>
+<edge source="lobster (panulirus spp.)" target="pasal 8 ayat (1) uu nomor 31 tahun 2004">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 8 ayat (1) mengatur pengawasan Lobster.</data>
+  <data key="d6">objek pengawasan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+</edge>
+<edge source="lobster (panulirus spp.)" target="peraturan menteri kelautan dan perikanan republik indonesia nomor 56/permen-kp/2016">
+  <data key="d4">10.0</data>
+  <data key="d5">Peraturan Menteri mengatur larangan terhadap Lobster.</data>
+  <data key="d6">objek pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+</edge>
+<edge source="kepiting (scylla spp.)" target="pasal 7 ayat (2) uu nomor 31 tahun 2004">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 7 ayat (2) mengatur kewajiban terkait Kepiting (Scylla spp.).</data>
+  <data key="d6">objek kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+</edge>
+<edge source="kepiting (scylla spp.)" target="pasal 8 ayat (1) uu nomor 31 tahun 2004">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 8 ayat (1) mengatur pengawasan Kepiting.</data>
+  <data key="d6">objek pengawasan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+</edge>
+<edge source="kepiting (scylla spp.)" target="peraturan menteri kelautan dan perikanan republik indonesia nomor 56/permen-kp/2016">
+  <data key="d4">10.0</data>
+  <data key="d5">Peraturan Menteri mengatur larangan terhadap Kepiting.</data>
+  <data key="d6">objek pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+</edge>
+<edge source="rajungan (portunus spp.)" target="pasal 7 ayat (2) uu nomor 31 tahun 2004">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 7 ayat (2) mengatur kewajiban terkait Rajungan (Portunus spp.).</data>
+  <data key="d6">objek kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+</edge>
+<edge source="rajungan (portunus spp.)" target="pasal 8 ayat (1) uu nomor 31 tahun 2004">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 8 ayat (1) mengatur pengawasan Rajungan.</data>
+  <data key="d6">objek pengawasan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+</edge>
+<edge source="rajungan (portunus spp.)" target="peraturan menteri kelautan dan perikanan republik indonesia nomor 56/permen-kp/2016">
+  <data key="d4">10.0</data>
+  <data key="d5">Peraturan Menteri mengatur larangan terhadap Rajungan.</data>
+  <data key="d6">objek pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+</edge>
+<edge source="keputusan presiden nomor 121/p tahun 2014" target="keputusan presiden nomor 83/p tahun 2015">
+  <data key="d4">10.0</data>
+  <data key="d5">Keputusan Presiden Nomor 83/P Tahun 2015 mengubah Keputusan Presiden Nomor 121/P Tahun 2014.</data>
+  <data key="d6">perubahan peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0003</data>
+</edge>
+<edge source="pasal 1 permen kp nomor 56 tahun 2016" target="setiap orang">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 1 mendefinisikan istilah Setiap Orang.</data>
+  <data key="d6">definisi istilah</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0003</data>
+</edge>
+<edge source="setiap orang" target="pasal 1 uu nomor 31 tahun 2004">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 mendefinisikan Setiap Orang.</data>
+  <data key="d6">definisi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+</edge>
+<edge source="setiap orang" target="korporasi">
+  <data key="d4">8.0</data>
+  <data key="d5">Korporasi adalah bagian dari definisi Setiap Orang.</data>
+  <data key="d6">definisi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+</edge>
+<edge source="setiap orang" target="pasal 7 ayat (1) uu nomor 31 tahun 2004">
+  <data key="d4">11.0</data>
+  <data key="d5">Pasal 7 ayat (1) melarang Setiap Orang menjual benih lobster.</data>
+  <data key="d6">larangan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="setiap orang" target="pasal 7 ayat (2) uu nomor 31 tahun 2004">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 7 ayat (2) mengatur kewajiban bagi Setiap Orang.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+</edge>
+<edge source="pasal 1 uu nomor 31 tahun 2004" target="korporasi">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 mendefinisikan Korporasi.</data>
+  <data key="d6">definisi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+</edge>
+<edge source="pasal 1 uu nomor 31 tahun 2004" target="menteri">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 mendefinisikan Menteri.</data>
+  <data key="d6">definisi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+</edge>
+<edge source="pasal 1 uu nomor 31 tahun 2004" target="direktur jenderal">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 mendefinisikan Direktur Jenderal.</data>
+  <data key="d6">definisi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+</edge>
+<edge source="direktur jenderal" target="melakukan pencatatan dan melaporkan hasil tangkapan">
+  <data key="d4">8.0</data>
+  <data key="d5">Laporan disampaikan kepada Direktur Jenderal.</data>
+  <data key="d6">pelaporan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+</edge>
+<edge source="pasal 2 uu nomor 31 tahun 2004" target="kewajiban syarat lobster">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 2 menetapkan Kewajiban Syarat Lobster.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+</edge>
+<edge source="pasal 3 uu nomor 31 tahun 2004" target="kewajiban syarat kepiting">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 3 menetapkan Kewajiban Syarat Kepiting.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0004</data>
+</edge>
+<edge source="pasal 3 huruf c uu nomor 31 tahun 2004" target="surat keterangan asal">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 3 huruf c mensyaratkan adanya Surat Keterangan Asal.</data>
+  <data key="d6">syarat dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+</edge>
+<edge source="pasal 3 huruf d uu nomor 31 tahun 2004" target="surat keterangan asal">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 3 huruf d mensyaratkan adanya Surat Keterangan Asal.</data>
+  <data key="d6">syarat dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+</edge>
+<edge source="pasal 4 ayat (1) uu nomor 31 tahun 2004" target="harmonized system code 0306.29.10.00">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 4 ayat (1) merujuk pada kode HS 0306.29.10.00.</data>
+  <data key="d6">identifikasi kode</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0005</data>
+</edge>
+<edge source="pasal 4 ayat (1) uu nomor 31 tahun 2004" target="negara republik indonesia">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 4 ayat (1) mengatur wilayah Negara Republik Indonesia.</data>
+  <data key="d6">wilayah berlaku</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="surat keterangan asal" target="pasal 4 ayat (2) uu nomor 31 tahun 2004">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 4 ayat (2) mensyaratkan Surat Keterangan Asal.</data>
+  <data key="d6">kewajiban dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="pasal 5 uu nomor 31 tahun 2004" target="pendidikan, penelitian, dan pengembangan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 5 memberikan pengecualian untuk kepentingan Pendidikan, Penelitian, dan Pengembangan.</data>
+  <data key="d6">tujuan pengecualian</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="pasal 7 ayat (1) uu nomor 31 tahun 2004" target="benih lobster">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 7 ayat (1) melarang penjualan Benih Lobster.</data>
+  <data key="d6">larangan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0006</data>
+</edge>
+<edge source="pasal 7 ayat (1) uu nomor 31 tahun 2004" target="dilarang menjual benih lobster untuk budidaya">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 7 ayat (1) menetapkan kewajiban larangan.</data>
+  <data key="d6">pengaturan kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+</edge>
+<edge source="pasal 7 ayat (2) uu nomor 31 tahun 2004" target="melepaskan lobster, kepiting, dan rajungan yang tidak sesuai ketentuan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 7 ayat (2) mewajibkan tindakan pelepasan.</data>
+  <data key="d6">pengaturan kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+</edge>
+<edge source="pasal 7 ayat (2) uu nomor 31 tahun 2004" target="melakukan pencatatan dan melaporkan hasil tangkapan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 7 ayat (2) mewajibkan tindakan pencatatan dan pelaporan.</data>
+  <data key="d6">pengaturan kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+</edge>
+<edge source="pasal 7 ayat (3) uu nomor 31 tahun 2004" target="dikenakan sanksi sesuai ketentuan peraturan perundang-undangan">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 7 ayat (3) menetapkan sanksi.</data>
+  <data key="d6">pengenaan sanksi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+</edge>
+<edge source="budidaya" target="pasal 6 permen kp nomor 56 tahun 2016">
+  <data key="d4">7.0</data>
+  <data key="d5">Ketentuan materi muatan dalam Pasal 6</data>
+  <data key="d6">muatan regulasi</data>
+  <data key="d7">flat_anchoring</data>
+</edge>
+<edge source="kepala pelabuhan pangkalan" target="melakukan pencatatan dan melaporkan hasil tangkapan">
+  <data key="d4">8.0</data>
+  <data key="d5">Laporan disampaikan melalui Kepala Pelabuhan Pangkalan.</data>
+  <data key="d6">pelaporan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+</edge>
+<edge source="surat izin penangkapan ikan" target="melakukan pencatatan dan melaporkan hasil tangkapan">
+  <data key="d4">8.0</data>
+  <data key="d5">Pelaporan dilakukan sebagaimana tercantum dalam Surat Izin Penangkapan Ikan.</data>
+  <data key="d6">rujukan dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0007</data>
+</edge>
+<edge source="pasal 8 ayat (2) uu nomor 31 tahun 2004" target="petugas karantina">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 8 ayat (2) mewajibkan koordinasi dengan petugas karantina.</data>
+  <data key="d6">koordinasi tugas</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+</edge>
+<edge source="pasal 8 ayat (2) uu nomor 31 tahun 2004" target="tempat penampungan atau pengumpul">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 8 ayat (2) mengatur pengawasan di tempat penampungan atau pengumpul.</data>
+  <data key="d6">lokasi pengawasan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+</edge>
+<edge source="pasal 8 ayat (3) uu nomor 31 tahun 2004" target="petugas karantina">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 8 ayat (3) menetapkan kewajiban pengawasan oleh petugas karantina.</data>
+  <data key="d6">pengaturan tugas</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+</edge>
+<edge source="pasal 8 ayat (3) uu nomor 31 tahun 2004" target="tempat pemasukan dan/atau pengeluaran">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 8 ayat (3) mengatur pengawasan di tempat pemasukan dan/atau pengeluaran.</data>
+  <data key="d6">lokasi pengawasan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+</edge>
+<edge source="pasal 10 uu nomor 31 tahun 2004" target="berita negara republik indonesia">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 10 memerintahkan pengundangan dalam Berita Negara Republik Indonesia.</data>
+  <data key="d6">pengundangan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0008</data>
+</edge>
+<edge source="berita negara republik indonesia" target="pasal 10 permen kp nomor 56 tahun 2016">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 10 mengatur pengundangan dalam Berita Negara Republik Indonesia.</data>
+  <data key="d6">prosedur pengundangan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+</edge>
+<edge source="berita negara republik indonesia" target="direktur jenderal peraturan perundang-undangan">
+  <data key="d4">9.0</data>
+  <data key="d5">Direktur Jenderal mengundangkan peraturan ke dalam Berita Negara Republik Indonesia.</data>
+  <data key="d6">prosedur pengundangan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+</edge>
+<edge source="peraturan menteri kelautan dan perikanan republik indonesia nomor 56/permen-kp/2016" target="pasal 10 permen kp nomor 56 tahun 2016">
+  <data key="d4">10.0</data>
+  <data key="d5">Peraturan Menteri memuat Pasal 10.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+</edge>
+<edge source="direktur jenderal peraturan perundang-undangan" target="kementerian hukum dan hak asasi manusia">
+  <data key="d4">8.0</data>
+  <data key="d5">Direktur Jenderal merupakan bagian dari Kementerian Hukum dan Hak Asasi Manusia.</data>
+  <data key="d6">struktur organisasi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016__chunk-0009</data>
+</edge>
+</graph></graphml>

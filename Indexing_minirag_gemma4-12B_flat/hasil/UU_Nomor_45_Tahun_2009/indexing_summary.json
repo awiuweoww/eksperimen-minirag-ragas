@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-22T18:48:40.147658",
+  "mode": "flat_1_layer_per_dokumen",
+  "dokumen": "UU_Nomor_45_Tahun_2009",
+  "doc_title": "UU Nomor 45 Tahun 2009",
+  "doc_canonical_id": "uu nomor 45 tahun 2009",
+  "llm_model": "gemma4:12b",
+  "embed_model": "bge-m3:latest",
+  "total_chunks": 66,
+  "total_nodes": 607,
+  "total_edges": 872,
+  "isolated_nodes": 0,
+  "sum_chunk_llm_seconds": 5328.69
+}

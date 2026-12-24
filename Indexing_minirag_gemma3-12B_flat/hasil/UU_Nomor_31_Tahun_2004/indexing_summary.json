@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-12-24T16:00:03.709611",
+  "mode": "flat_1_layer_per_dokumen",
+  "dokumen": "UU_Nomor_31_Tahun_2004",
+  "doc_title": "UU Nomor 31 Tahun 2004",
+  "doc_canonical_id": "uu nomor 31 tahun 2004",
+  "llm_model": "gemma3:12b",
+  "embed_model": "bge-m3:latest",
+  "total_chunks": 96,
+  "total_nodes": 1011,
+  "total_edges": 1445,
+  "isolated_nodes": 0,
+  "duration_seconds": 1587.06,
+  "duration_minutes": 26.45
+}

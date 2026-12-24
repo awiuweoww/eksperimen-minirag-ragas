@@ -1,0 +1,2668 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d6" for="edge" attr.name="keywords" attr.type="string"/>
+<key id="d5" for="edge" attr.name="description" attr.type="string"/>
+<key id="d4" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d3" for="node" attr.name="entity_type" attr.type="string"/>
+<key id="d2" for="node" attr.name="entity_name" attr.type="string"/>
+<key id="d1" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d0" for="node" attr.name="description" attr.type="string"/>
+<graph edgedefault="undirected"><node id="permen kp nomor 5 tahun 2005">
+  <data key="d0">Peraturan Menteri Kelautan dan Perikanan Nomor 5 Tahun 2005 tentang Persyaratan dan Tata Cara Pengenaan Tarif atas Jenis Penerimaan Negara Bukan Pajak di Bidang Perikanan.</data>
+  <data key="d1">doc_root:PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005</data>
+  <data key="d2">permen kp nomor 5 tahun 2005</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="uu nomor 15 tahun 2002">
+  <data key="d0">Undang-undang tentang Karantina Ikan. &lt;SEP&gt; Undang-undang yang memuat konsiderans mengenai peraturan perundang-undangan di lingkungan Departemen Kelautan dan Perikanan. &lt;SEP&gt; Undang-undang yang menjadi dasar hukum pembentukan peraturan. &lt;SEP&gt; Undang-undang tentang pengawalan dan pengawasan kesehatan ikan dan produk perikanan. &lt;SEP&gt; Undang-undang tentang karantina ikan. &lt;SEP&gt; Undang-undang tentang Karantina Hewan, Ikan, dan Tumbuhan. &lt;SEP&gt; Undang-undang tentang pengawetan dan keamanan hasil perikanan. &lt;SEP&gt; Undang-undang yang mengatur tentang tindakan karantina dan biaya terkait.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">uu nomor 15 tahun 2002</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="peraturan menteri kelautan dan perikanan nomor: per. 05/men/2005">
+  <data key="d0">Peraturan Menteri tentang Tindakan Karantina Ikan untuk Pengeluaran Media Pembawa Hama dan Penyakit Ikan Karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001</data>
+  <data key="d2">peraturan menteri kelautan dan perikanan nomor: per. 05/men/2005</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="keputusan menteri pertanian nomor 245/kpts/lb.730/4/90">
+  <data key="d0">Keputusan Menteri Pertanian tentang Tindakan Karantina Ikan Hidup Yang Dikeluarkan Dari Wilayah Negara Republik Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">keputusan menteri pertanian nomor 245/kpts/lb.730/4/90</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="uu nomor 5 tahun 1990">
+  <data key="d0">Undang-undang tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001</data>
+  <data key="d2">uu nomor 5 tahun 1990</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="uu nomor 16 tahun 1992">
+  <data key="d0">Undang-undang tentang Karantina Hewan, Ikan dan Tumbuhan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001</data>
+  <data key="d2">uu nomor 16 tahun 1992</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="menteri kelautan dan perikanan">
+  <data key="d0">Pejabat yang menetapkan Peraturan Menteri Kelautan dan Perikanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001</data>
+  <data key="d2">menteri kelautan dan perikanan</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="tindakan karantina ikan">
+  <data key="d0">Tindakan karantina ikan untuk pengeluaran media pembawa hama dan penyakit ikan karantina. &lt;SEP&gt; Kegiatan untuk mencegah masuk dan tersebarnya hama dan penyakit ikan karantina atau keluarnya hama dan penyakit ikan dari wilayah Negara Republik Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004</data>
+  <data key="d2">tindakan karantina ikan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="media pembawa hama dan penyakit ikan karantina">
+  <data key="d0">Media yang dapat membawa hama dan penyakit pada ikan karantina. &lt;SEP&gt; Ikan dan/atau Benda Lain yang dapat membawa hama dan penyakit ikan karantina, disingkat media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+  <data key="d2">media pembawa hama dan penyakit ikan karantina</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 34 pp nomor 15 tahun 2002">
+  <data key="d0">Pasal dalam Peraturan Pemerintah Nomor 15 Tahun 2002 yang menjadi dasar pelaksanaan tindakan karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001</data>
+  <data key="d2">pasal 34 pp nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="perpres nomor 10 tahun 2005">
+  <data key="d0">Peraturan Presiden tentang Unit Organisasi dan Tugas Eselon I Kementerian Negara Republik Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+  <data key="d2">perpres nomor 10 tahun 2005</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="perpres nomor 15 tahun 2005">
+  <data key="d0">Peraturan Presiden yang mengubah Peraturan Presiden Nomor 10 Tahun 2005.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+  <data key="d2">perpres nomor 15 tahun 2005</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="keputusan menteri kelautan dan perikanan nomor kep.24/men/2002">
+  <data key="d0">Keputusan Menteri tentang Tata Cara dan Teknik Penyusunan Peraturan Perundang–undangan di Lingkungan Departemen Kelautan dan Perikanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+  <data key="d2">keputusan menteri kelautan dan perikanan nomor kep.24/men/2002</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="keputusan menteri kelautan dan perikanan nomor kep.05/men/2003">
+  <data key="d0">Keputusan Menteri tentang Organisasi dan Tata Kerja Departemen Kelautan dan Perikanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+  <data key="d2">keputusan menteri kelautan dan perikanan nomor kep.05/men/2003</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="keputusan menteri kelautan dan perikanan nomor kep.15/men/2003">
+  <data key="d0">Keputusan Menteri tentang Instalasi Karantina Ikan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+  <data key="d2">keputusan menteri kelautan dan perikanan nomor kep.15/men/2003</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="keputusan menteri kelautan dan perikanan nomor kep.16/men/2003">
+  <data key="d0">Keputusan Menteri tentang Penetapan Tempat-tempat Pemasukan dan Pengeluaran Media Pembawa Hama dan Penyakit Ikan Karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+  <data key="d2">keputusan menteri kelautan dan perikanan nomor kep.16/men/2003</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="keputusan menteri kelautan dan perikanan nomor kep.17/men/2003">
+  <data key="d0">Keputusan Menteri tentang Penetapan Jenis-Jenis Hama dan Penyakit Ikan Karantina, Golongan, Media Pembawa, dan Sebarannya.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+  <data key="d2">keputusan menteri kelautan dan perikanan nomor kep.17/men/2003</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="keputusan menteri kelautan dan perikanan nomor kep.41/men/2003">
+  <data key="d0">Keputusan Menteri tentang Tata Cara Penetapan dan Pencabutan Kawasan Karantina Ikan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004</data>
+  <data key="d2">keputusan menteri kelautan dan perikanan nomor kep.41/men/2003</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="keputusan menteri kelautan dan perikanan nomor kep.32/men/2004">
+  <data key="d0">Keputusan Menteri tentang Organisasi dan Tata Kerja Unit Pelaksana Teknis Karantina Ikan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004</data>
+  <data key="d2">keputusan menteri kelautan dan perikanan nomor kep.32/men/2004</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="pasal 1 permen kp nomor 5 tahun 2005">
+  <data key="d0">Ketentuan umum mengenai definisi tindakan karantina, pengeluaran, dan tempat pengeluaran.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004</data>
+  <data key="d2">pasal 1 permen kp nomor 5 tahun 2005</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pengeluaran">
+  <data key="d0">Kegiatan mengeluarkan media pembawa dari wilayah Negara Republik Indonesia ke luar negeri atau antar area di dalam negeri.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004</data>
+  <data key="d2">pengeluaran</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="tempat pengeluaran">
+  <data key="d0">Lokasi seperti pelabuhan, bandar udara, atau pos perbatasan yang ditetapkan untuk mengeluarkan media pembawa. &lt;SEP&gt; Lokasi seperti pelabuhan, bandar udara, atau kantor pos yang ditetapkan untuk mengeluarkan media pembawa. &lt;SEP&gt; Lokasi di mana media pembawa diperiksa atau dikeluarkan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+  <data key="d2">tempat pengeluaran</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="hama dan penyakit ikan karantina">
+  <data key="d0">Objek yang dicegah masuk atau tersebarnya melalui tindakan karantina. &lt;SEP&gt; HPIK, yaitu hama dan penyakit ikan yang menjadi objek karantina. &lt;SEP&gt; Hama dan penyakit ikan karantina, disingkat HPIK. &lt;SEP&gt; Organisme atau penyakit yang menjadi objek karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+  <data key="d2">hama dan penyakit ikan karantina</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="media pembawa">
+  <data key="d0">Sarana yang membawa hama dan penyakit ikan yang menjadi objek pengeluaran. &lt;SEP&gt; Objek yang dibawa yang dapat mengandung hama dan penyakit ikan karantina. &lt;SEP&gt; Objek yang dibawa keluar dari wilayah Negara Republik Indonesia atau antar area di dalam wilayah Negara Republik Indonesia. &lt;SEP&gt; Objek yang dapat membawa hama atau penyakit ikan karantina. &lt;SEP&gt; Media yang dapat membawa hama dan penyakit ikan karantina. &lt;SEP&gt; Media pembawa yang dapat membawa penyakit atau hama. &lt;SEP&gt; Objek yang menjadi sasaran tindakan karantina untuk pengeluaran. &lt;SEP&gt; Objek yang akan dikenakan tindakan karantina. &lt;SEP&gt; Media yang membawa ikan atau produk perikanan yang akan dikeluarkan dari wilayah atau antar area. &lt;SEP&gt; Media yang dapat membawa HPIK. &lt;SEP&gt; Objek yang dibawa yang menjadi sasaran tindakan karantina. &lt;SEP&gt; Objek yang akan dikeluarkan yang mengandung jenis, jumlah, dan ukuran tertentu. &lt;SEP&gt; Sarana pengangkutan yang membawa ikan atau produk perikanan. &lt;SEP&gt; Media pembawa yang dilarang dan/atau diatur/dibatasi berdasarkan jenis, jumlah, ukuran, tujuan, dan/atau maksud pengeluarannya. &lt;SEP&gt; Sarana pengangkutan ikan atau produk perikanan. &lt;SEP&gt; Objek yang dibawa yang dapat menjadi media penyebaran hama atau penyakit ikan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+  <data key="d2">media pembawa</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="negara republik indonesia">
+  <data key="d0">Negara yang wilayahnya menjadi objek perlindungan karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004</data>
+  <data key="d2">negara republik indonesia</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="pasal 1 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai tempat pengeluaran media pembawa hama dan penyakit ikan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+  <data key="d2">pasal 1 ayat (3) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 1 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai definisi Area dalam wilayah Negara Republik Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+  <data key="d2">pasal 1 ayat (4) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="area">
+  <data key="d0">Daerah dalam suatu pulau, pulau, atau kelompok pulau di dalam wilayah Negara Republik Indonesia yang dikaitkan dengan pencegahan penyebaran hama dan penyakit ikan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+  <data key="d2">area</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 1 ayat (5) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai definisi Media Pembawa Hama dan Penyakit Ikan Karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+  <data key="d2">pasal 1 ayat (5) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="ikan">
+  <data key="d0">Semua biota perairan yang sebagian atau seluruh daur hidupnya berada di dalam air, dalam keadaan hidup atau mati, termasuk bagian-bagiannya.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+  <data key="d2">ikan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="benda lain">
+  <data key="d0">Media pembawa selain ikan yang mempunyai potensi penyebaran hama dan penyakit ikan karantina. &lt;SEP&gt; Objek pengeluaran yang dikecualikan dari kewajiban Sertifikat Kesehatan Ikan Domestik. &lt;SEP&gt; Benda selain barang bawaan dan barang muatan. &lt;SEP&gt; Benda lain yang termasuk dalam kategori media pembawa. &lt;SEP&gt; Media pembawa yang berupa benda lain. &lt;SEP&gt; Media pembawa selain barang bawaan, barang muatan, atau kiriman pos.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+  <data key="d2">benda lain</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 1 ayat (6) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai definisi Ikan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+  <data key="d2">pasal 1 ayat (6) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 1 ayat (7) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai definisi Benda Lain.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+  <data key="d2">pasal 1 ayat (7) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 1 ayat (8) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai definisi Penahanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+  <data key="d2">pasal 1 ayat (8) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="penahanan">
+  <data key="d0">Tindakan menahan media pembawa yang akan dimasukkan atau dikeluarkan ke atau dari wilayah Negara Republik Indonesia atau dari suatu area ke area lain.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+  <data key="d2">penahanan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 1 ayat (9) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai definisi Sertifikat Kesehatan Ikan dan Produk Perikanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+  <data key="d2">pasal 1 ayat (9) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="sertifikat kesehatan ikan dan produk perikanan">
+  <data key="d0">Dokumen resmi yang disingkat Health Certificate for Fish, yang menyatakan media pembawa bebas dari hama dan penyakit ikan karantina. &lt;SEP&gt; Dokumen resmi yang ditandatangani oleh petugas karantina ikan yang menyatakan media pembawa bebas dari hama dan penyakit ikan karantina. &lt;SEP&gt; Sertifikat kesehatan yang disingkat SKIPP. &lt;SEP&gt; Health Certificate for Fish and Fish Products. &lt;SEP&gt; Health Certificate for Fish yang dipersyaratkan negara tujuan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+  <data key="d2">sertifikat kesehatan ikan dan produk perikanan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="petugas karantina ikan">
+  <data key="d0">Petugas yang menandatangani Sertifikat Kesehatan Ikan dan Produk Perikanan. &lt;SEP&gt; Pegawai negeri tertentu yang diberi tugas untuk melakukan tindakan karantina berdasarkan peraturan perundang-undangan yang berlaku.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006</data>
+  <data key="d2">petugas karantina ikan</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="pasal 1 uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan umum mengenai definisi istilah dalam karantina ikan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006</data>
+  <data key="d2">pasal 1 uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="surat kesehatan ikan domestik">
+  <data key="d0">Dokumen resmi yang ditandatangani oleh petugas karantina ikan untuk pengeluaran media pembawa antar area di dalam wilayah Negara Republik Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006</data>
+  <data key="d2">surat kesehatan ikan domestik</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pemilik media pembawa">
+  <data key="d0">Orang atau badan hukum yang memiliki media pembawa dan/atau yang bertanggung jawab atas pemasukan, pengeluaran atau transit media pembawa. &lt;SEP&gt; Orang atau badan yang memiliki media pembawa. &lt;SEP&gt; Pihak yang memiliki media pembawa atau kuasanya. &lt;SEP&gt; Pemilik dari media pembawa atau kuasanya. &lt;SEP&gt; Pihak yang memiliki media pembawa dan penerima sertifikat. &lt;SEP&gt; Pemilik dari media pembawa. &lt;SEP&gt; Pemilik dari media pembawa yang menjadi subjek biaya. &lt;SEP&gt; Pemilik dari media pembawa yang dikenakan biaya karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">pemilik media pembawa</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="pasal 2 uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan kewajiban pengeluaran media pembawa ke luar negeri. &lt;SEP&gt; Ketentuan kewajiban pengeluaran media pembawa dari wilayah Negara Republik Indonesia ke luar negeri. &lt;SEP&gt; Ketentuan mengenai media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+  <data key="d2">pasal 2 uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="tempat-tempat pengeluaran">
+  <data key="d0">Lokasi yang telah ditetapkan untuk pengeluaran media pembawa ke luar negeri. &lt;SEP&gt; Lokasi yang telah ditetapkan untuk pengeluaran media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+  <data key="d2">tempat-tempat pengeluaran</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="kewajiban pengeluaran media pembawa ke luar negeri">
+  <data key="d0">Kewajiban untuk melalui tempat pengeluaran yang ditetapkan dan dilaporkan kepada petugas karantina. &lt;SEP&gt; Kewajiban melalui tempat ditetapkan, dilaporkan ke petugas karantina, dan dilengkapi sertifikat.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+  <data key="d2">kewajiban pengeluaran media pembawa ke luar negeri</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="pasal 3 uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan pembuktian persyaratan dari negara tujuan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+  <data key="d2">pasal 3 uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 4 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan kewajiban pengeluaran media pembawa antar area di dalam wilayah Negara Republik Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+  <data key="d2">pasal 4 ayat (1) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="petugas karantina">
+  <data key="d0">Pejabat yang berwenang melakukan tindakan karantina dan menerbitkan sertifikat. &lt;SEP&gt; Pejabat yang menerima laporan, melakukan tindakan karantina, dan menerbitkan sertifikat. &lt;SEP&gt; Petugas yang menerima laporan dan media pembawa. &lt;SEP&gt; Petugas yang berwenang menerima laporan dan melakukan tindakan karantina. &lt;SEP&gt; Petugas yang melaksanakan tindakan karantina. &lt;SEP&gt; Petugas yang berwenang melakukan tindakan karantina dan pemeriksaan. &lt;SEP&gt; Pejabat yang berwenang melakukan pemeriksaan dan menyerahkan sertifikat. &lt;SEP&gt; Petugas yang berwenang menerima laporan dan media pembawa. &lt;SEP&gt; Pejabat yang berwenang melakukan pemeriksaan terhadap media pembawa. &lt;SEP&gt; Pejabat yang berwenang melakukan pemeriksaan, menerbitkan surat, dan melakukan penahanan. &lt;SEP&gt; Pejabat yang berwenang menandatangani dokumen karantina dan melakukan tindakan karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+  <data key="d2">petugas karantina</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="sertifikat kesehatan ikan domestik">
+  <data key="d0">Sertifikat kesehatan untuk pengeluaran media pembawa antar area di dalam wilayah Negara Republik Indonesia. &lt;SEP&gt; Dokumen kesehatan ikan domestik yang diterbitkan oleh petugas karantina. &lt;SEP&gt; Sertifikat kesehatan untuk perpindahan media pembawa antar area di dalam negeri. &lt;SEP&gt; Sertifikat kesehatan untuk ikan domestik. &lt;SEP&gt; Sertifikat kesehatan untuk pengeluaran media pembawa di dalam wilayah NKRI.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+  <data key="d2">sertifikat kesehatan ikan domestik</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="kuasa">
+  <data key="d0">Pihak yang mewakili pemilik media pembawa. &lt;SEP&gt; Pihak yang bertindak atas nama pemilik media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">kuasa</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="kewajiban pengeluaran media pembawa antar area">
+  <data key="d0">Kewajiban melalui tempat ditetapkan, dilaporkan ke petugas karantina, dan dilengkapi sertifikat domestik.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+  <data key="d2">kewajiban pengeluaran media pembawa antar area</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="pasal 4 ayat (1) huruf b uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan pelaporan dan penyerahan media pembawa kepada petugas karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+  <data key="d2">pasal 4 ayat (1) huruf b uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 4 ayat (1) huruf c uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan kelengkapan Sertifikat Kesehatan Ikan Domestik.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+  <data key="d2">pasal 4 ayat (1) huruf c uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 4 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan pengecualian kewajiban Sertifikat Kesehatan Ikan Domestik untuk Benda Lain.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+  <data key="d2">pasal 4 ayat (2) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 5 uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan penahanan dan penolakan media pembawa yang dilarang atau tidak memenuhi syarat.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+  <data key="d2">pasal 5 uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 6 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan kewajiban karantina untuk pengeluaran media pembawa dari area tidak bebas HPIK ke area bebas HPIK.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+  <data key="d2">pasal 6 ayat (1) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 6 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d0">Definisi area tidak bebas HPIK berdasarkan hasil pemantauan. &lt;SEP&gt; Ketentuan definisi Area Tidak Bebas HPIK.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+  <data key="d2">pasal 6 ayat (2) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="area tidak bebas hpik">
+  <data key="d0">Area yang berdasarkan hasil pemantauan ditemukan adanya hama dan penyakit ikan karantina. &lt;SEP&gt; Area yang berdasarkan hasil pemantauan telah ditemukan hama dan penyakit ikan karantina. &lt;SEP&gt; Area yang mengandung HPIK (Hama Penyakit Ikan Karantina).</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+  <data key="d2">area tidak bebas hpik</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="area bebas hpik">
+  <data key="d0">Area yang bebas dari hama dan penyakit ikan karantina. &lt;SEP&gt; Area yang berdasarkan hasil pemantauan tidak ditemukan hama dan penyakit ikan karantina. &lt;SEP&gt; Area yang bebas dari HPIK.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+  <data key="d2">area bebas hpik</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="dilaporkan dan diserahkan">
+  <data key="d0">Kewajiban melaporkan dan menyerahkan media pembawa kepada petugas karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+  <data key="d2">dilaporkan dan diserahkan</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="dilengkapi sertifikat kesehatan ikan domestik">
+  <data key="d0">Kewajiban melengkapi dokumen sertifikat kesehatan ikan domestik.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+  <data key="d2">dilengkapi sertifikat kesehatan ikan domestik</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="penahanan dan/atau penolakan">
+  <data key="d0">Tindakan penahanan atau penolakan terhadap media pembawa yang dilarang atau tidak memenuhi syarat.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+  <data key="d2">penahanan dan/atau penolakan</data>
+  <data key="d3">sanksi</data>
+</node>
+<node id="pasal 6 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan definisi Area Bebas HPIK.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+  <data key="d2">pasal 6 ayat (3) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 6 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan dasar penetapan area bebas dan tidak bebas HPIK.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+  <data key="d2">pasal 6 ayat (4) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 7 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan kewajiban pemilik barang bawaan dan barang muatan untuk melaporkan media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+  <data key="d2">pasal 7 ayat (1) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 4 uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai media pembawa. &lt;SEP&gt; Ketentuan mengenai pengeluaran media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+  <data key="d2">pasal 4 uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pemilik">
+  <data key="d0">Pemilik barang bawaan, barang muatan, atau kiriman pos.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+  <data key="d2">pemilik</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="barang bawaan">
+  <data key="d0">Barang yang dibawa oleh orang. &lt;SEP&gt; Barang yang dibawa oleh orang atau hewan. &lt;SEP&gt; Media pembawa yang berupa barang bawaan. &lt;SEP&gt; Media pembawa yang dibawa oleh orang.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+  <data key="d2">barang bawaan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="barang muatan">
+  <data key="d0">Barang yang dimuat dalam sarana pengangkutan. &lt;SEP&gt; Media pembawa yang berupa barang muatan. &lt;SEP&gt; Media pembawa yang dimuat pada sarana pengangkutan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+  <data key="d2">barang muatan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="kiriman pos">
+  <data key="d0">Barang yang dikirim melalui jasa pos. &lt;SEP&gt; Media pembawa yang berupa kiriman pos. &lt;SEP&gt; Media pembawa yang dikirim melalui jasa pos.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+  <data key="d2">kiriman pos</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="melaporkan dan menyerahkan media pembawa">
+  <data key="d0">Kewajiban pemilik untuk melaporkan dan menyerahkan media pembawa kepada petugas karantina. &lt;SEP&gt; Kewajiban pemilik media pembawa untuk melaporkan dan menyerahkan media pembawa kepada petugas karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+  <data key="d2">melaporkan dan menyerahkan media pembawa</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="melaksanakan tindakan karantina">
+  <data key="d0">Kewajiban untuk melaksanakan tindakan karantina sesuai persyaratan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+  <data key="d2">melaksanakan tindakan karantina</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="pasal 7 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d0"></data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+  <data key="d2">pasal 7 ayat (2) uu nomor 15 tahun 2002</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 7 ayat (2) huruf a uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan kewajiban pemilik barang bawaan untuk melaporkan dan menyerahkan media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+  <data key="d2">pasal 7 ayat (2) huruf a uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 7 ayat (2) huruf b uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan kewajiban pemilik barang muatan atau kiriman pos atau Benda Lain untuk melaporkan dan menyerahkan media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+  <data key="d2">pasal 7 ayat (2) huruf b uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="tindakan karantina">
+  <data key="d0">Serangkaian tindakan meliputi pemeriksaan, pengasingan, pengamatan, perlakuan, penahanan, penolakan, pemusnahan, dan pembebasan. &lt;SEP&gt; Serangkaian tindakan yang meliputi pemeriksaan, pengasingan, pengamatan, perlakuan, penahanan, penolakan, pemusnahan, dan pembebasan. &lt;SEP&gt; Tindakan yang dikenakan terhadap media pembawa. &lt;SEP&gt; Tindakan yang dilakukan untuk mencegah masuknya HPIK. &lt;SEP&gt; Tindakan yang dilakukan terhadap media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">tindakan karantina</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="instalasi karantina ikan">
+  <data key="d0">Tempat dilakukannya tindakan karantina. &lt;SEP&gt; Tempat beserta sarana dan fasilitas yang digunakan untuk melaksanakan tindakan karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+  <data key="d2">instalasi karantina ikan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 8 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan pelaksanaan tindakan karantina jika syarat terpenuhi.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+  <data key="d2">pasal 8 ayat (1) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 8 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan penolakan media pembawa jika syarat tidak terpenuhi.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+  <data key="d2">pasal 8 ayat (2) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 9 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d0">Daftar jenis tindakan karantina. &lt;SEP&gt; Ketentuan mengenai jenis tindakan karantina untuk pengeluaran media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+  <data key="d2">pasal 9 ayat (1) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 9 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan lokasi pelaksanaan tindakan karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+  <data key="d2">pasal 9 ayat (2) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 9 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d0">Definisi instalasi karantina ikan. &lt;SEP&gt; Ketentuan mengenai hasil pemeriksaan secara klinis dan/atau laboratoris.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+  <data key="d2">pasal 9 ayat (3) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 9 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai metode pemeriksaan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+  <data key="d2">pasal 9 ayat (4) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pemeriksaan klinis">
+  <data key="d0">Metode pemeriksaan secara klinis.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+  <data key="d2">pemeriksaan klinis</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pemeriksaan laboratoris">
+  <data key="d0">Metode pemeriksaan secara laboratoris.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+  <data key="d2">pemeriksaan laboratoris</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 9 ayat (5) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan pengambilan sampel media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+  <data key="d2">pasal 9 ayat (5) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pengambilan sampel">
+  <data key="d0">Kegiatan pengambilan sampel terhadap media pembawa untuk keperluan pemeriksaan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+  <data key="d2">pengambilan sampel</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="pasal 9 ayat (6) uu nomor 15 tahun 2002">
+  <data key="d0">Larangan terhadap media pembawa selama tindakan karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+  <data key="d2">pasal 9 ayat (6) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="larangan pemindahtempatan">
+  <data key="d0">Larangan memindahtempatkan media pembawa dari instalasi karantina ikan ke tempat lain.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+  <data key="d2">larangan pemindahtempatan</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="larangan dipindahtangankan">
+  <data key="d0">Larangan dipindahtangankan dari pemilik media pembawa kepada pihak lain.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+  <data key="d2">larangan dipindahtangankan</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="larangan ditukar">
+  <data key="d0">Larangan ditukar dengan media pembawa dari jenis yang sama atau jenis lain.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+  <data key="d2">larangan ditukar</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="pasal 10 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan kesesuaian media pembawa dengan surat permohonan pemeriksaan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+  <data key="d2">pasal 10 ayat (1) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 10 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan kewajiban mengajukan permohonan ulang jika media pembawa tidak sesuai.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+  <data key="d2">pasal 10 ayat (2) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 10 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan pengecualian untuk kelebihan jumlah media pembawa hingga 5%.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+  <data key="d2">pasal 10 ayat (3) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 10 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan tindakan karantina terhadap kelebihan media pembawa pada ayat (3).</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+  <data key="d2">pasal 10 ayat (4) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 10 ayat (5) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan penolakan terhadap kelebihan media pembawa yang melebihi 5%.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+  <data key="d2">pasal 10 ayat (5) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="surat permohonan pemeriksaan">
+  <data key="d0">Dokumen yang disampaikan oleh pemilik media pembawa atau kuasanya.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+  <data key="d2">surat permohonan pemeriksaan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="kuasanya">
+  <data key="d0">Pihak yang mewakili pemilik media pembawa. &lt;SEP&gt; Pihak yang diberi kuasa oleh pemilik media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+  <data key="d2">kuasanya</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="kewajiban mengajukan permohonan ulang">
+  <data key="d0">Kewajiban mengajukan permohonan ulang jika jenis, jumlah, atau ukuran tidak sesuai.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+  <data key="d2">kewajiban mengajukan permohonan ulang</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="kelebihan jumlah media pembawa">
+  <data key="d0">Kelebihan jumlah media pembawa hingga paling banyak 5% (lima persen).</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+  <data key="d2">kelebihan jumlah media pembawa</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="penolakan">
+  <data key="d0">Tindakan penolakan terhadap kelebihan media pembawa yang melebihi 5%. &lt;SEP&gt; Tindakan penghentian pengeluaran media pembawa karena ketidaksesuaian. &lt;SEP&gt; Tindakan penolakan terhadap pengeluaran media pembawa yang tidak memenuhi syarat.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+  <data key="d2">penolakan</data>
+  <data key="d3">sanksi</data>
+</node>
+<node id="pasal 11 ayat (1) huruf a uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan pembebasan media pembawa yang bebas HPI ke luar negeri. &lt;SEP&gt; Ketentuan pembebasan media pembawa yang bebas HPIK dengan Sertifikat Kesehatan Ikan Domestik.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+  <data key="d2">pasal 11 ayat (1) huruf a uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 11 ayat (1) huruf b uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan penolakan dan pemusnahan media pembawa yang tertular HPIK Golongan I ke luar negeri. &lt;SEP&gt; Ketentuan penolakan dan pemusnahan media pembawa yang tertular HPIK Golongan I atau rusak.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+  <data key="d2">pasal 11 ayat (1) huruf b uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 11 ayat (1) huruf c uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan pemberian perlakuan bagi media pembawa yang tertular HPIK Golongan II ke luar negeri. &lt;SEP&gt; Ketentuan pemberian perlakuan bagi media pembawa yang tertular HPIK Golongan II.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+  <data key="d2">pasal 11 ayat (1) huruf c uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 11 ayat (2) huruf a uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan pembebasan media pembawa yang bebas HPIK antar area di dalam negeri.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+  <data key="d2">pasal 11 ayat (2) huruf a uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 11 ayat (2) huruf b uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan penolakan dan pemusnahan media pembawa yang tertular HPIK Golongan I atau rusak antar area di dalam negeri.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+  <data key="d2">pasal 11 ayat (2) huruf b uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="hama dan penyakit ikan">
+  <data key="d0">HPI, organisme pengganggu kesehatan ikan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+  <data key="d2">hama dan penyakit ikan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="hpik golongan i">
+  <data key="d0">Hama dan Penyakit Ikan Karantina Golongan I. &lt;SEP&gt; Hama Penyakit Ikan Karantina Golongan I.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+  <data key="d2">hpik golongan i</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="hpik golongan ii">
+  <data key="d0">Hama dan Penyakit Ikan Karantina Golongan II. &lt;SEP&gt; Hama Penyakit Ikan Karantina Golongan II.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+  <data key="d2">hpik golongan ii</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pembebasan">
+  <data key="d0">Hak untuk mengeluarkan media pembawa setelah memenuhi syarat. &lt;SEP&gt; Pemberian izin pengeluaran media pembawa setelah memenuhi syarat.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+  <data key="d2">pembebasan</data>
+  <data key="d3">hak</data>
+</node>
+<node id="pemusnahan">
+  <data key="d0">Kewajiban untuk memusnahkan media pembawa yang tertular HPIK Golongan I. &lt;SEP&gt; Tindakan pemusnahan media pembawa yang tidak memenuhi syarat. &lt;SEP&gt; Tindakan pemusnahan terhadap media pembawa yang ditolak dan tidak diurus.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+  <data key="d2">pemusnahan</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="pemberian perlakuan">
+  <data key="d0">Kewajiban untuk memberikan perlakuan pada media pembawa yang tertular HPIK Golongan II.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+  <data key="d2">pemberian perlakuan</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="pasal 11 ayat (3) huruf a uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan pembebasan media pembawa yang dapat disembuhkan dengan Sertifikat Kesehatan Ikan dan Produk Perikanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+  <data key="d2">pasal 11 ayat (3) huruf a uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 11 ayat (3) huruf b uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan penolakan dan pemusnahan media pembawa yang tidak dapat disembuhkan dari HPIK Golongan II.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+  <data key="d2">pasal 11 ayat (3) huruf b uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 12 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan jangka waktu pelaksanaan tindakan karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+  <data key="d2">pasal 12 ayat (1) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 9 uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai tindakan karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+  <data key="d2">pasal 9 uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="hpik">
+  <data key="d0">Hama Penyakit Ikan Karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+  <data key="d2">hpik</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="perlakuan">
+  <data key="d0">Tindakan perlakuan terhadap media pembawa yang tertular HPIK Golongan II.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+  <data key="d2">perlakuan</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="jangka waktu pelaksanaan">
+  <data key="d0">Waktu paling lama 14 hari untuk tindakan karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+  <data key="d2">jangka waktu pelaksanaan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pemeriksaan klinis dan/atau laboratoris">
+  <data key="d0">Hasil pemeriksaan yang digunakan sebagai dasar perpanjangan tindakan karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+  <data key="d2">pemeriksaan klinis dan/atau laboratoris</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 12 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan perpanjangan jangka waktu tindakan karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+  <data key="d2">pasal 12 ayat (2) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 13 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan kewajiban petugas karantina melakukan pemeriksaan ulang.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+  <data key="d2">pasal 13 ayat (1) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pemeriksaan ulang">
+  <data key="d0">Tindakan pengecekan kesesuaian dokumen dengan fisik media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+  <data key="d2">pemeriksaan ulang</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="dokumen karantina">
+  <data key="d0">Dokumen yang berisi informasi mengenai media pembawa. &lt;SEP&gt; Dokumen yang memuat informasi jenis, jumlah, dan ukuran media pembawa. &lt;SEP&gt; Dokumen persyaratan yang harus dilengkapi oleh pemilik media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+  <data key="d2">dokumen karantina</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 13 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai kuantitas dan metode pemilihan pemeriksaan ulang.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+  <data key="d2">pasal 13 ayat (2) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 13 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan batas waktu pelaksanaan pemeriksaan ulang. &lt;SEP&gt; Ketentuan waktu pelaksanaan tindakan pemeriksaan ulang.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+  <data key="d2">pasal 13 ayat (3) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 13 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan penyerahan sertifikat kesehatan jika dokumen sesuai dengan media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+  <data key="d2">pasal 13 ayat (4) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 13 ayat (5) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan penolakan jika terdapat ketidaksesuaian jenis media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+  <data key="d2">pasal 13 ayat (5) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 13 ayat (6) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan penolakan terhadap kelebihan jumlah dan/atau ukuran media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+  <data key="d2">pasal 13 ayat (6) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 14 uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan pengemasan kembali media pembawa setelah pemeriksaan ulang.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+  <data key="d2">pasal 14 uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="tindakan pemeriksaan ulang">
+  <data key="d0">Proses pemeriksaan kembali dokumen karantina dengan media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+  <data key="d2">tindakan pemeriksaan ulang</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pengemasan kembali">
+  <data key="d0">Tindakan mengemas kembali media pembawa oleh pemilik atau kuasanya.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+  <data key="d2">pengemasan kembali</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="pasal 15 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan penolakan pengeluaran media pembawa ke luar negeri tanpa Sertifikat Kesehatan Ikan dan Produk Perikanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+  <data key="d2">pasal 15 ayat (1) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 15 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan penolakan pengeluaran media pembawa antar area di dalam wilayah NKRI tanpa Sertifikat Kesehatan Ikan Domestik.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+  <data key="d2">pasal 15 ayat (2) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 15 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan tindakan pemusnahan bagi media pembawa yang ditolak dan tidak diurus.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+  <data key="d2">pasal 15 ayat (3) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 16 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan kewajiban pelaporan dan penyerahan media pembawa kepada petugas karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+  <data key="d2">pasal 16 ayat (1) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="tindakan pemusnahan">
+  <data key="d0">Tindakan pemusnahan terhadap media pembawa yang ditolak.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+  <data key="d2">tindakan pemusnahan</data>
+  <data key="d3">sanksi</data>
+</node>
+<node id="pasal 16 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan tujuan pelaporan dan penyerahan media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+  <data key="d2">pasal 16 ayat (2) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 16 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan kewajiban pemeriksaan visual oleh petugas karantina. &lt;SEP&gt; Ketentuan mengenai pemeriksaan media pembawa. &lt;SEP&gt; Ketentuan mengenai pemeriksaan media pembawa secara visual.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">pasal 16 ayat (3) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 17 uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan kewajiban pelaporan dan penyerahan media pembawa berdasarkan jenis barang.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+  <data key="d2">pasal 17 uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 18 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan penerbitan Surat Keterangan Lalu Lintas Ikan/Produk Perikanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+  <data key="d2">pasal 18 ayat (1) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pelaporan dan penyerahan media pembawa">
+  <data key="d0">Kewajiban untuk melaporkan dan menyerahkan media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+  <data key="d2">pelaporan dan penyerahan media pembawa</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="pemeriksaan secara visual">
+  <data key="d0">Kewajiban petugas karantina untuk memeriksa media pembawa secara visual.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+  <data key="d2">pemeriksaan secara visual</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="surat keterangan lalu lintas ikan/produk perikanan">
+  <data key="d0">Surat Keterangan Lalu Lintas Ikan/Produk Perikanan, disingkat SKLI. &lt;SEP&gt; Dokumen resmi yang menyatakan media pembawa dapat dilalulintaskan (SKLLIP).</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+  <data key="d2">surat keterangan lalu lintas ikan/produk perikanan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 18 ayat (1) huruf a uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan penerbitan Surat Keterangan Lalu Lintas Ikan/Produk Perikanan jika media pembawa sesuai ketentuan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+  <data key="d2">pasal 18 ayat (1) huruf a uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 18 ayat (1) huruf b uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan penahanan atau penolakan jika media pembawa tidak sesuai ketentuan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+  <data key="d2">pasal 18 ayat (1) huruf b uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 18 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan pemusnahan media pembawa yang ditolak pengeluarannya dan tidak diurus.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+  <data key="d2">pasal 18 ayat (2) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 18 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d0">Definisi dan fungsi Surat Keterangan Lalu Lintas Ikan/Produk Perikanan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+  <data key="d2">pasal 18 ayat (3) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="surat penahanan sementara">
+  <data key="d0">Dokumen yang diterbitkan untuk menahan media pembawa yang tidak sesuai ketentuan. &lt;SEP&gt; Dokumen resmi yang menyatakan penahanan terhadap media pembawa di tempat pengeluaran.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+  <data key="d2">surat penahanan sementara</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="surat penolakan">
+  <data key="d0">Dokumen yang diterbitkan untuk menolak pengeluaran media pembawa. &lt;SEP&gt; Dokumen resmi yang menyatakan penolakan terhadap pengeluaran media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+  <data key="d2">surat penolakan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pemilik/kuasa">
+  <data key="d0">Pemilik atau kuasa dari media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+  <data key="d2">pemilik/kuasa</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="dilalulintaskan">
+  <data key="d0">Hak untuk melalulintaskan media pembawa ke luar wilayah atau ke area lain di dalam wilayah Negara Republik Indonesia.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+  <data key="d2">dilalulintaskan</data>
+  <data key="d3">hak</data>
+</node>
+<node id="pasal 18 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai dokumen Surat Penahanan Sementara.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+  <data key="d2">pasal 18 ayat (4) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 18 ayat (5) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai dokumen Surat Penolakan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+  <data key="d2">pasal 18 ayat (5) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 19 uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai kekebalan petugas karantina dari tuntutan ganti rugi.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+  <data key="d2">pasal 19 uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="ganti rugi">
+  <data key="d0">Kompensasi atas kerusakan, kematian ikan, atau keterlambatan pemberangkatan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+  <data key="d2">ganti rugi</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 20 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai pembebanan biaya tindakan karantina. &lt;SEP&gt; Ketentuan mengenai pembebanan biaya tindakan karantina kepada pemilik media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">pasal 20 ayat (1) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 20 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan mengenai status penerimaan biaya karantina sebagai PNBP. &lt;SEP&gt; Ketentuan mengenai status penerimaan biaya karantina sebagai penerimaan negara bukan pajak.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">pasal 20 ayat (2) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="penerimaan negara bukan pajak">
+  <data key="d0">Penerimaan negara yang bukan berasal dari pajak, disingkat PNBP. &lt;SEP&gt; Penerimaan yang berasal dari biaya tindakan karantina.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">penerimaan negara bukan pajak</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="kas negara">
+  <data key="d0">Tempat penyetoran penerimaan negara. &lt;SEP&gt; Tempat penyetoran penerimaan negara bukan pajak.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020&lt;SEP&gt;PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">kas negara</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 20 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d0">Pengecualian biaya karantina untuk pemeriksaan media pembawa secara visual.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">pasal 20 ayat (3) uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 21 uu nomor 15 tahun 2002">
+  <data key="d0">Kewenangan Menteri untuk menetapkan kewajiban tambahan bagi pengeluaran media pembawa.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">pasal 21 uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 22 uu nomor 15 tahun 2002">
+  <data key="d0">Ketentuan pencabutan Keputusan Menteri Pertanian Nomor 245/Kpts/LB.730/4/90.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">pasal 22 uu nomor 15 tahun 2002</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pemeriksaan media pembawa secara visual">
+  <data key="d0">Proses pemeriksaan media pembawa yang tidak dikenakan biaya.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">pemeriksaan media pembawa secara visual</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="kewajiban tambahan">
+  <data key="d0">Kewajiban tambahan yang dapat ditetapkan oleh Menteri.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">kewajiban tambahan</data>
+  <data key="d3">kewajiban</data>
+</node>
+<node id="menteri">
+  <data key="d0">Pejabat yang berwenang menetapkan kewajiban tambahan.</data>
+  <data key="d1">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+  <data key="d2">menteri</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="pasal 4 permen kp nomor 5 tahun 2005">
+  <data key="d0">Pasal dalam struktur peraturan permen kp nomor 5 tahun 2005</data>
+  <data key="d1">legal_anchoring</data>
+  <data key="d2">pasal 4 permen kp nomor 5 tahun 2005</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 11 permen kp nomor 5 tahun 2005">
+  <data key="d0">Pasal dalam struktur peraturan permen kp nomor 5 tahun 2005</data>
+  <data key="d1">legal_anchoring</data>
+  <data key="d2">pasal 11 permen kp nomor 5 tahun 2005</data>
+  <data key="d3">struktur</data>
+</node>
+<edge source="permen kp nomor 5 tahun 2005" target="uu nomor 5 tahun 1990">
+  <data key="d4">7.0</data>
+  <data key="d5">Ketentuan materi muatan dalam Pembukaan &amp; Konsiderans</data>
+  <data key="d6">muatan regulasi</data>
+  <data key="d7">flat_anchoring</data>
+</edge>
+<edge source="permen kp nomor 5 tahun 2005" target="uu nomor 16 tahun 1992">
+  <data key="d4">7.0</data>
+  <data key="d5">Ketentuan materi muatan dalam Pembukaan &amp; Konsiderans</data>
+  <data key="d6">muatan regulasi</data>
+  <data key="d7">flat_anchoring</data>
+</edge>
+<edge source="permen kp nomor 5 tahun 2005" target="pasal 1 permen kp nomor 5 tahun 2005">
+  <data key="d4">10.0</data>
+  <data key="d5">permen kp nomor 5 tahun 2005 memuat ketentuan pasal 1 permen kp nomor 5 tahun 2005</data>
+  <data key="d6">struktur peraturan</data>
+  <data key="d7">legal_anchoring</data>
+</edge>
+<edge source="permen kp nomor 5 tahun 2005" target="pasal 4 permen kp nomor 5 tahun 2005">
+  <data key="d4">10.0</data>
+  <data key="d5">permen kp nomor 5 tahun 2005 memuat ketentuan pasal 4 permen kp nomor 5 tahun 2005</data>
+  <data key="d6">struktur peraturan</data>
+  <data key="d7">legal_anchoring</data>
+</edge>
+<edge source="permen kp nomor 5 tahun 2005" target="pasal 11 permen kp nomor 5 tahun 2005">
+  <data key="d4">10.0</data>
+  <data key="d5">permen kp nomor 5 tahun 2005 memuat ketentuan pasal 11 permen kp nomor 5 tahun 2005</data>
+  <data key="d6">struktur peraturan</data>
+  <data key="d7">legal_anchoring</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="peraturan menteri kelautan dan perikanan nomor: per. 05/men/2005">
+  <data key="d4">9.0</data>
+  <data key="d5">Peraturan Menteri merupakan pelaksanaan dari UU Nomor 15 Tahun 2002.</data>
+  <data key="d6">dasar hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="perpres nomor 10 tahun 2005">
+  <data key="d4">9.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 mencantumkan Peraturan Presiden Nomor 10 Tahun 2005 dalam konsiderans.</data>
+  <data key="d6">konsiderans</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="keputusan menteri kelautan dan perikanan nomor kep.24/men/2002">
+  <data key="d4">9.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 mencantumkan Keputusan Menteri Nomor KEP.24/MEN/2002 dalam konsiderans.</data>
+  <data key="d6">konsiderans</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="keputusan menteri kelautan dan perikanan nomor kep.05/men/2003">
+  <data key="d4">9.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 mencantumkan Keputusan Menteri Nomor KEP.05/MEN/2003 dalam konsiderans.</data>
+  <data key="d6">konsiderans</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="keputusan menteri kelautan dan perikanan nomor kep.15/men/2003">
+  <data key="d4">9.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 mencantumkan Keputusan Menteri Nomor KEP.15/MEN/2003 dalam konsiderans.</data>
+  <data key="d6">konsiderans</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="keputusan menteri kelautan dan perikanan nomor kep.16/men/2003">
+  <data key="d4">9.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 mencantumkan Keputusan Menteri Nomor KEP.16/MEN/2003 dalam konsiderans.</data>
+  <data key="d6">konsiderans</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="keputusan menteri kelautan dan perikanan nomor kep.17/men/2003">
+  <data key="d4">9.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 mencantumkan Keputusan Menteri Nomor KEP.17/MEN/2003 dalam konsiderans.</data>
+  <data key="d6">konsiderans</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="keputusan menteri kelautan dan perikanan nomor kep.41/men/2003">
+  <data key="d4">9.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 mencantumkan Keputusan Menteri Nomor KEP.41/MEN/2003 dalam konsiderans.</data>
+  <data key="d6">konsiderans</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="keputusan menteri kelautan dan perikanan nomor kep.32/men/2004">
+  <data key="d4">9.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 mencantumkan Keputusan Menteri Nomor KEP.32/MEN/2004 dalam konsiderans.</data>
+  <data key="d6">konsiderans</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 1 uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 1.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 2 uu nomor 15 tahun 2002">
+  <data key="d4">11.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 2.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 3 uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 3.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 4 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 4 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 4 ayat (1) huruf b uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 4 ayat (1) huruf b.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 4 ayat (1) huruf c uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 4 ayat (1) huruf c.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 4 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 4 ayat (2).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 5 uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 5.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 6 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 6 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 6 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">11.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 6 ayat (2).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 6 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 6 ayat (3).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 6 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 6 ayat (4).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 7 ayat (2) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 7 ayat (2) huruf a.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 7 ayat (2) huruf b uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 7 ayat (2) huruf b.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 9 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 9 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 9 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 9 ayat (2).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 9 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 9 ayat (3).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 9 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 9 ayat (4).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 9 ayat (5) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 9 ayat (5).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 9 ayat (6) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 9 ayat (6).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 10 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 10 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 10 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 10 ayat (2).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 10 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 10 ayat (3).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 10 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 10 ayat (4).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 10 ayat (5) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 10 ayat (5).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 11 ayat (1) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">11.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 11 ayat (1) huruf a.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 11 ayat (1) huruf b uu nomor 15 tahun 2002">
+  <data key="d4">11.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 11 ayat (1) huruf b.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 11 ayat (1) huruf c uu nomor 15 tahun 2002">
+  <data key="d4">11.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 11 ayat (1) huruf c.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 11 ayat (2) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 11 ayat (2) huruf a.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 11 ayat (2) huruf b uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 11 ayat (2) huruf b.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 11 ayat (3) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 11 ayat (3) huruf a.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 11 ayat (3) huruf b uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 11 ayat (3) huruf b.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 12 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">11.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 12 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 13 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 13 ayat (3).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 13 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 13 ayat (4).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 13 ayat (5) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 13 ayat (5).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 13 ayat (6) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 13 ayat (6).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 14 uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 14.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 15 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 15 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 15 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 15 ayat (2).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 15 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 15 ayat (3).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 16 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 16 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 16 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 16 ayat (2).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 16 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 16 ayat (3).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 17 uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 17.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 18 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 18 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 18 ayat (1) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 18 ayat (1) huruf a.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 18 ayat (1) huruf b uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 18 ayat (1) huruf b.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 18 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 18 ayat (2).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 18 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 18 ayat (3).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 18 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 18 ayat (4).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 18 ayat (5) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 18 ayat (5).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 19 uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 19.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 20 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">11.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 20 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 20 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">11.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 20 ayat (2).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 20 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 20 ayat (3).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 21 uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 21.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+</edge>
+<edge source="uu nomor 15 tahun 2002" target="pasal 22 uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Nomor 15 Tahun 2002 memuat Pasal 22.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+</edge>
+<edge source="peraturan menteri kelautan dan perikanan nomor: per. 05/men/2005" target="tindakan karantina ikan">
+  <data key="d4">10.0</data>
+  <data key="d5">Peraturan Menteri mengatur tentang Tindakan Karantina Ikan.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001</data>
+</edge>
+<edge source="peraturan menteri kelautan dan perikanan nomor: per. 05/men/2005" target="media pembawa hama dan penyakit ikan karantina">
+  <data key="d4">9.0</data>
+  <data key="d5">Peraturan Menteri mengatur pengeluaran media pembawa hama dan penyakit ikan karantina.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001</data>
+</edge>
+<edge source="peraturan menteri kelautan dan perikanan nomor: per. 05/men/2005" target="pasal 34 pp nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Peraturan Menteri merupakan pelaksanaan dari Pasal 34 Peraturan Pemerintah Nomor 15 Tahun 2002.</data>
+  <data key="d6">dasar hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001</data>
+</edge>
+<edge source="peraturan menteri kelautan dan perikanan nomor: per. 05/men/2005" target="keputusan menteri pertanian nomor 245/kpts/lb.730/4/90">
+  <data key="d4">8.0</data>
+  <data key="d5">Peraturan Menteri dibuat karena Keputusan Menteri Pertanian dianggap tidak sesuai lagi.</data>
+  <data key="d6">latar belakang</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001</data>
+</edge>
+<edge source="peraturan menteri kelautan dan perikanan nomor: per. 05/men/2005" target="menteri kelautan dan perikanan">
+  <data key="d4">10.0</data>
+  <data key="d5">Menteri Kelautan dan Perikanan menetapkan Peraturan Menteri.</data>
+  <data key="d6">penetapan peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0001</data>
+</edge>
+<edge source="keputusan menteri pertanian nomor 245/kpts/lb.730/4/90" target="pasal 22 uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 22 menyatakan Keputusan Menteri Pertanian Nomor 245/Kpts/LB.730/4/90 tidak berlaku.</data>
+  <data key="d6">pencabutan peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+</edge>
+<edge source="tindakan karantina ikan" target="pasal 1 permen kp nomor 5 tahun 2005">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 mendefinisikan Tindakan Karantina Ikan.</data>
+  <data key="d6">pengaturan definisi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004</data>
+</edge>
+<edge source="tindakan karantina ikan" target="hama dan penyakit ikan karantina">
+  <data key="d4">9.0</data>
+  <data key="d5">Tindakan karantina dilakukan untuk mencegah hama dan penyakit ikan.</data>
+  <data key="d6">tujuan tindakan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004</data>
+</edge>
+<edge source="media pembawa hama dan penyakit ikan karantina" target="tempat pengeluaran">
+  <data key="d4">8.0</data>
+  <data key="d5">Tempat Pengeluaran ditetapkan untuk mengeluarkan media pembawa.</data>
+  <data key="d6">fungsi lokasi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+</edge>
+<edge source="media pembawa hama dan penyakit ikan karantina" target="ikan">
+  <data key="d4">8.0</data>
+  <data key="d5">Media pembawa dapat berupa Ikan.</data>
+  <data key="d6">komposisi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+</edge>
+<edge source="media pembawa hama dan penyakit ikan karantina" target="benda lain">
+  <data key="d4">8.0</data>
+  <data key="d5">Media pembawa dapat berupa Benda Lain.</data>
+  <data key="d6">komposisi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+</edge>
+<edge source="perpres nomor 10 tahun 2005" target="perpres nomor 15 tahun 2005">
+  <data key="d4">10.0</data>
+  <data key="d5">Peraturan Presiden Nomor 15 Tahun 2005 mengubah Peraturan Presiden Nomor 10 Tahun 2005.</data>
+  <data key="d6">perubahan peraturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0003</data>
+</edge>
+<edge source="pasal 1 permen kp nomor 5 tahun 2005" target="pengeluaran">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 mendefinisikan Pengeluaran.</data>
+  <data key="d6">pengaturan definisi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004</data>
+</edge>
+<edge source="pasal 1 permen kp nomor 5 tahun 2005" target="tempat pengeluaran">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 mendefinisikan Tempat Pengeluaran.</data>
+  <data key="d6">pengaturan definisi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004</data>
+</edge>
+<edge source="pasal 1 permen kp nomor 5 tahun 2005" target="pasal 1 ayat (5) uu nomor 15 tahun 2002">
+  <data key="d4">7.0</data>
+  <data key="d5">Ketentuan materi muatan dalam Pasal 1</data>
+  <data key="d6">muatan regulasi</data>
+  <data key="d7">flat_anchoring</data>
+</edge>
+<edge source="pengeluaran" target="media pembawa">
+  <data key="d4">8.0</data>
+  <data key="d5">Pengeluaran adalah mengeluarkan media pembawa.</data>
+  <data key="d6">definisi objek</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004</data>
+</edge>
+<edge source="tempat pengeluaran" target="negara republik indonesia">
+  <data key="d4">7.0</data>
+  <data key="d5">Tempat pengeluaran ditetapkan di wilayah Negara Republik Indonesia.</data>
+  <data key="d6">lokasi wilayah</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0004</data>
+</edge>
+<edge source="tempat pengeluaran" target="pasal 1 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (3) mengatur tentang Tempat Pengeluaran.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+</edge>
+<edge source="hama dan penyakit ikan karantina" target="area tidak bebas hpik">
+  <data key="d4">11.0</data>
+  <data key="d5">Area tidak bebas HPIK ditemukan Hama dan Penyakit Ikan Karantina.</data>
+  <data key="d6">kondisi wilayah</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="hama dan penyakit ikan karantina" target="area bebas hpik">
+  <data key="d4">8.0</data>
+  <data key="d5">Area Bebas HPIK tidak mengandung HPIK.</data>
+  <data key="d6">hubungan konsep</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+</edge>
+<edge source="hama dan penyakit ikan karantina" target="pasal 6 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Penetapan area didasarkan pada daerah sebar HPIK.</data>
+  <data key="d6">dasar penetapan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+</edge>
+<edge source="hama dan penyakit ikan karantina" target="pasal 18 ayat (5) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Penolakan dilakukan karena media pembawa tidak bebas dari hama dan penyakit ikan karantina.</data>
+  <data key="d6">alasan penolakan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="media pembawa" target="pemilik media pembawa">
+  <data key="d4">8.0</data>
+  <data key="d5">Pemilik Media Pembawa memiliki atau bertanggung jawab atas media pembawa.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006</data>
+</edge>
+<edge source="media pembawa" target="kewajiban pengeluaran media pembawa ke luar negeri">
+  <data key="d4">9.0</data>
+  <data key="d5">Media pembawa wajib memenuhi kewajiban pengeluaran ke luar negeri.</data>
+  <data key="d6">subjek kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+</edge>
+<edge source="media pembawa" target="pasal 5 uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 5 mengatur penahanan media pembawa yang dilarang.</data>
+  <data key="d6">pengaturan objek</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="media pembawa" target="pasal 8 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Petugas Karantina dapat menolak media pembawa.</data>
+  <data key="d6">objek penolakan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+</edge>
+<edge source="media pembawa" target="tindakan karantina">
+  <data key="d4">8.0</data>
+  <data key="d5">Tindakan karantina dilakukan terhadap media pembawa.</data>
+  <data key="d6">objek tindakan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="media pembawa" target="pasal 10 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 10 ayat (1) mengatur kesesuaian Media Pembawa.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+</edge>
+<edge source="media pembawa" target="pasal 11 ayat (1) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (1) huruf a mengatur media pembawa.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="media pembawa" target="pasal 11 ayat (2) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (2) huruf a mengatur media pembawa antar area.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="media pembawa" target="hpik">
+  <data key="d4">8.0</data>
+  <data key="d5">Media Pembawa dapat tertular HPIK.</data>
+  <data key="d6">hubungan konsep</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="media pembawa" target="sertifikat kesehatan ikan domestik">
+  <data key="d4">8.0</data>
+  <data key="d5">Media Pembawa diberikan Sertifikat Kesehatan Ikan Domestik.</data>
+  <data key="d6">hubungan dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="media pembawa" target="sertifikat kesehatan ikan dan produk perikanan">
+  <data key="d4">8.0</data>
+  <data key="d5">Media Pembawa diberikan Sertifikat Kesehatan Ikan dan Produk Perikanan.</data>
+  <data key="d6">hubungan dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="media pembawa" target="pemusnahan">
+  <data key="d4">8.0</data>
+  <data key="d5">Media Pembawa dapat dikenakan Pemusnahan.</data>
+  <data key="d6">tindakan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="media pembawa" target="perlakuan">
+  <data key="d4">8.0</data>
+  <data key="d5">Media Pembawa dapat diberi Perlakuan.</data>
+  <data key="d6">tindakan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="media pembawa" target="tindakan pemeriksaan ulang">
+  <data key="d4">9.0</data>
+  <data key="d5">Tindakan Pemeriksaan Ulang dilakukan terhadap Media Pembawa.</data>
+  <data key="d6">objek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="media pembawa" target="pasal 15 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 15 ayat (1) mengatur pengeluaran media pembawa.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="media pembawa" target="pasal 16 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 16 ayat (2) mengatur tujuan pelaporan media pembawa.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="media pembawa" target="pasal 16 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pemeriksaan dilakukan terhadap media pembawa.</data>
+  <data key="d6">objek pemeriksaan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="media pembawa" target="pasal 18 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Surat Penahanan Sementara ditujukan terhadap media pembawa.</data>
+  <data key="d6">objek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="pasal 1 ayat (4) uu nomor 15 tahun 2002" target="area">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (4) mengatur tentang Area.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+</edge>
+<edge source="ikan" target="pasal 1 ayat (6) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (6) mendefinisikan Ikan.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+</edge>
+<edge source="benda lain" target="pasal 1 ayat (7) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (7) mendefinisikan Benda Lain.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+</edge>
+<edge source="benda lain" target="pasal 4 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 4 ayat (2) mengatur pengecualian untuk Benda Lain.</data>
+  <data key="d6">objek pengecualian</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="benda lain" target="pemilik">
+  <data key="d4">8.0</data>
+  <data key="d5">Pemilik memiliki benda lain.</data>
+  <data key="d6">kepemilikan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+</edge>
+<edge source="benda lain" target="pengambilan sampel">
+  <data key="d4">8.0</data>
+  <data key="d5">Pengambilan sampel benda lain dilakukan di instalasi karantina ikan.</data>
+  <data key="d6">lokasi pengambilan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="benda lain" target="pasal 17 uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Benda lain termasuk dalam kewajiban pelaporan.</data>
+  <data key="d6">objek kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="pasal 1 ayat (8) uu nomor 15 tahun 2002" target="penahanan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (8) mendefinisikan Penahanan.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+</edge>
+<edge source="pasal 1 ayat (9) uu nomor 15 tahun 2002" target="sertifikat kesehatan ikan dan produk perikanan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (9) mendefinisikan Sertifikat Kesehatan Ikan dan Produk Perikanan.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+</edge>
+<edge source="sertifikat kesehatan ikan dan produk perikanan" target="petugas karantina ikan">
+  <data key="d4">10.0</data>
+  <data key="d5">Sertifikat Kesehatan Ikan dan Produk Perikanan ditandatangani oleh Petugas Karantina Ikan.</data>
+  <data key="d6">otoritas</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0005</data>
+</edge>
+<edge source="sertifikat kesehatan ikan dan produk perikanan" target="pasal 1 uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 mendefinisikan Sertifikat Kesehatan Ikan dan Produk Perikanan.</data>
+  <data key="d6">definisi istilah</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006</data>
+</edge>
+<edge source="sertifikat kesehatan ikan dan produk perikanan" target="kewajiban pengeluaran media pembawa ke luar negeri">
+  <data key="d4">9.0</data>
+  <data key="d5">Pengeluaran ke luar negeri harus dilengkapi SKIPP.</data>
+  <data key="d6">dokumen kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+</edge>
+<edge source="sertifikat kesehatan ikan dan produk perikanan" target="pasal 3 uu nomor 15 tahun 2002">
+  <data key="d4">7.0</data>
+  <data key="d5">Pasal 3 mengatur pembuktian persyaratan yang berkaitan dengan SKIPP.</data>
+  <data key="d6">rujukan konsep</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+</edge>
+<edge source="sertifikat kesehatan ikan dan produk perikanan" target="pasal 11 ayat (1) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 11 ayat (1) huruf a memberikan Sertifikat Kesehatan Ikan dan Produk Perikanan.</data>
+  <data key="d6">hak/dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="sertifikat kesehatan ikan dan produk perikanan" target="pasal 11 ayat (3) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (3) huruf a memberikan Sertifikat Kesehatan Ikan dan Produk Perikanan.</data>
+  <data key="d6">pengaturan dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="sertifikat kesehatan ikan dan produk perikanan" target="pasal 13 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 13 ayat (4) mengatur penyerahan Sertifikat Kesehatan Ikan dan Produk Perikanan.</data>
+  <data key="d6">objek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="sertifikat kesehatan ikan dan produk perikanan" target="pasal 15 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 15 ayat (1) mensyaratkan Sertifikat Kesehatan Ikan dan Produk Perikanan.</data>
+  <data key="d6">kewajiban dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="petugas karantina ikan" target="pasal 1 uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 mendefinisikan Petugas Karantina Ikan.</data>
+  <data key="d6">definisi istilah</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006</data>
+</edge>
+<edge source="petugas karantina ikan" target="kewajiban pengeluaran media pembawa ke luar negeri">
+  <data key="d4">9.0</data>
+  <data key="d5">Pengeluaran media pembawa wajib dilaporkan dan diserahkan kepada petugas karantina.</data>
+  <data key="d6">pelaporan kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006</data>
+</edge>
+<edge source="petugas karantina ikan" target="surat kesehatan ikan domestik">
+  <data key="d4">8.0</data>
+  <data key="d5">Petugas karantina ikan menandatangani Surat Kesehatan Ikan Domestik.</data>
+  <data key="d6">wewenang petugas</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006</data>
+</edge>
+<edge source="pasal 1 uu nomor 15 tahun 2002" target="surat kesehatan ikan domestik">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 mendefinisikan Surat Kesehatan Ikan Domestik.</data>
+  <data key="d6">definisi istilah</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006</data>
+</edge>
+<edge source="pasal 1 uu nomor 15 tahun 2002" target="pemilik media pembawa">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 mendefinisikan Pemilik Media Pembawa.</data>
+  <data key="d6">definisi istilah</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006</data>
+</edge>
+<edge source="pemilik media pembawa" target="pasal 3 uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pemilik media pembawa menyampaikan permohonan tertulis.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+</edge>
+<edge source="pemilik media pembawa" target="pasal 10 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 10 ayat (1) menyebutkan Pemilik Media Pembawa.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+</edge>
+<edge source="pemilik media pembawa" target="pasal 10 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pemilik Media Pembawa dikenai Kewajiban Mengajukan Permohonan Ulang.</data>
+  <data key="d6">subjek kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+</edge>
+<edge source="pemilik media pembawa" target="pasal 12 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 12 ayat (1) mengatur penerimaan media pembawa dari Pemilik Media Pembawa.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="pemilik media pembawa" target="pasal 13 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pemilik Media Pembawa menerima sertifikat pada Pasal 13 ayat (4).</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="pemilik media pembawa" target="pasal 14 uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pemilik Media Pembawa melakukan Pengemasan Kembali.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="pemilik media pembawa" target="pasal 15 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 15 ayat (3) mengatur kewajiban pemilik media pembawa.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="pemilik media pembawa" target="pasal 16 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 16 ayat (1) mengatur kewajiban pemilik media pembawa.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="pemilik media pembawa" target="pasal 20 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Biaya karantina dibebankan kepada Pemilik Media Pembawa.</data>
+  <data key="d6">kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="pasal 2 uu nomor 15 tahun 2002" target="kewajiban pengeluaran media pembawa ke luar negeri">
+  <data key="d4">11.0</data>
+  <data key="d5">Pasal 2 mengatur Kewajiban Pengeluaran Media Pembawa ke Luar Negeri.</data>
+  <data key="d6">pengaturan kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006</data>
+</edge>
+<edge source="pasal 2 uu nomor 15 tahun 2002" target="pasal 7 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 7 ayat (1) merujuk pada Pasal 2.</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+</edge>
+<edge source="tempat-tempat pengeluaran" target="kewajiban pengeluaran media pembawa ke luar negeri">
+  <data key="d4">10.0</data>
+  <data key="d5">Pengeluaran media pembawa wajib melalui tempat-tempat pengeluaran yang ditetapkan.</data>
+  <data key="d6">syarat kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0006</data>
+</edge>
+<edge source="kewajiban pengeluaran media pembawa ke luar negeri" target="petugas karantina">
+  <data key="d4">8.0</data>
+  <data key="d5">Media pembawa harus dilaporkan dan diserahkan kepada petugas karantina.</data>
+  <data key="d6">pelaksana tindakan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+</edge>
+<edge source="pasal 3 uu nomor 15 tahun 2002" target="kuasa">
+  <data key="d4">8.0</data>
+  <data key="d5">Kuasa dapat menyampaikan permohonan tertulis.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+</edge>
+<edge source="pasal 4 ayat (1) uu nomor 15 tahun 2002" target="kewajiban pengeluaran media pembawa antar area">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 4 ayat (1) mengatur kewajiban pengeluaran antar area.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+</edge>
+<edge source="petugas karantina" target="pasal 4 ayat (1) huruf b uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Media pembawa dilaporkan dan diserahkan kepada petugas karantina.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="petugas karantina" target="pasal 4 ayat (1) huruf c uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Petugas karantina menerbitkan Sertifikat Kesehatan Ikan Domestik.</data>
+  <data key="d6">wewenang petugas</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="petugas karantina" target="melaporkan dan menyerahkan media pembawa">
+  <data key="d4">10.0</data>
+  <data key="d5">Media pembawa diserahkan kepada petugas karantina.</data>
+  <data key="d6">objek kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+</edge>
+<edge source="petugas karantina" target="pasal 8 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Petugas Karantina dapat melakukan penolakan.</data>
+  <data key="d6">wewenang petugas</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+</edge>
+<edge source="petugas karantina" target="pasal 12 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 12 ayat (1) mengatur tugas Petugas Karantina.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="petugas karantina" target="pasal 13 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Petugas karantina wajib melakukan pemeriksaan ulang.</data>
+  <data key="d6">kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+</edge>
+<edge source="petugas karantina" target="pasal 13 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Petugas Karantina menyerahkan sertifikat pada Pasal 13 ayat (4).</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="petugas karantina" target="pasal 14 uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Petugas Karantina mengawasi Pengemasan Kembali.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="petugas karantina" target="pasal 16 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 16 ayat (1) mewajibkan penyerahan kepada petugas karantina.</data>
+  <data key="d6">pihak penerima</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="petugas karantina" target="pasal 16 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 16 ayat (3) mewajibkan petugas karantina melakukan pemeriksaan.</data>
+  <data key="d6">kewajiban petugas</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="petugas karantina" target="pasal 18 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Petugas karantina berwenang menerbitkan SKLI.</data>
+  <data key="d6">hak petugas</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="petugas karantina" target="surat keterangan lalu lintas ikan/produk perikanan">
+  <data key="d4">10.0</data>
+  <data key="d5">Petugas Karantina menerbitkan Surat Keterangan Lalu Lintas Ikan/Produk Perikanan.</data>
+  <data key="d6">wewenang penerbitan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+</edge>
+<edge source="petugas karantina" target="surat penahanan sementara">
+  <data key="d4">10.0</data>
+  <data key="d5">Petugas Karantina menerbitkan Surat Penahanan Sementara.</data>
+  <data key="d6">wewenang penerbitan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+</edge>
+<edge source="petugas karantina" target="surat penolakan">
+  <data key="d4">10.0</data>
+  <data key="d5">Petugas Karantina menerbitkan Surat Penolakan.</data>
+  <data key="d6">wewenang penerbitan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+</edge>
+<edge source="petugas karantina" target="pasal 18 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Petugas Karantina yang menandatangani Surat Penahanan Sementara.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="petugas karantina" target="pasal 18 ayat (5) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Petugas Karantina yang menandatangani Surat Penolakan.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="petugas karantina" target="pasal 19 uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Petugas Karantina tidak dapat dituntut ganti rugi.</data>
+  <data key="d6">hak/kekebalan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="sertifikat kesehatan ikan domestik" target="kewajiban pengeluaran media pembawa antar area">
+  <data key="d4">9.0</data>
+  <data key="d5">Pengeluaran antar area harus dilengkapi sertifikat domestik.</data>
+  <data key="d6">dokumen kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0007</data>
+</edge>
+<edge source="sertifikat kesehatan ikan domestik" target="pasal 4 ayat (1) huruf c uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 4 ayat (1) huruf c mengatur kelengkapan sertifikat.</data>
+  <data key="d6">pengaturan dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="sertifikat kesehatan ikan domestik" target="pasal 4 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 4 ayat (2) mengecualikan kewajiban sertifikat untuk Benda Lain.</data>
+  <data key="d6">pengecualian</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="sertifikat kesehatan ikan domestik" target="pasal 11 ayat (2) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 11 ayat (2) huruf a memberikan Sertifikat Kesehatan Ikan Domestik.</data>
+  <data key="d6">hak/dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="sertifikat kesehatan ikan domestik" target="pasal 11 ayat (1) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (1) huruf a memberikan Sertifikat Kesehatan Ikan Domestik.</data>
+  <data key="d6">pengaturan dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="sertifikat kesehatan ikan domestik" target="pasal 11 ayat (3) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (3) huruf a memberikan Sertifikat Kesehatan Ikan Domestik.</data>
+  <data key="d6">pengaturan dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="sertifikat kesehatan ikan domestik" target="pasal 15 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 15 ayat (2) mensyaratkan Sertifikat Kesehatan Ikan Domestik.</data>
+  <data key="d6">kewajiban dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="kuasa" target="pasal 20 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Kuasa dibebankan biaya tindakan karantina.</data>
+  <data key="d6">subjek kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+</edge>
+<edge source="pasal 5 uu nomor 15 tahun 2002" target="penahanan dan/atau penolakan">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 5 mengenakan sanksi penahanan dan/atau penolakan.</data>
+  <data key="d6">pengenaan sanksi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="pasal 6 ayat (1) uu nomor 15 tahun 2002" target="dilaporkan dan diserahkan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 6 ayat (1) menetapkan kewajiban pelaporan dan penyerahan.</data>
+  <data key="d6">kewajiban hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="pasal 6 ayat (1) uu nomor 15 tahun 2002" target="area tidak bebas hpik">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 6 ayat (1) mengatur kewajiban dari area tidak bebas HPIK.</data>
+  <data key="d6">wilayah berlaku</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="pasal 6 ayat (1) uu nomor 15 tahun 2002" target="area bebas hpik">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 6 ayat (1) mengatur kewajiban ke area bebas HPIK.</data>
+  <data key="d6">wilayah tujuan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="pasal 6 ayat (2) uu nomor 15 tahun 2002" target="area tidak bebas hpik">
+  <data key="d4">11.0</data>
+  <data key="d5">Pasal 6 ayat (2) mendefinisikan Area Tidak Bebas HPIK.</data>
+  <data key="d6">definisi konsep</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0008</data>
+</edge>
+<edge source="area tidak bebas hpik" target="pasal 15 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 15 ayat (2) mengatur pengeluaran dari area tidak bebas HPIK.</data>
+  <data key="d6">wilayah berlaku</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="area bebas hpik" target="pasal 6 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 6 ayat (3) mendefinisikan Area Bebas HPIK.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+</edge>
+<edge source="area bebas hpik" target="pasal 15 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 15 ayat (2) mengatur pengeluaran ke area bebas HPIK.</data>
+  <data key="d6">wilayah berlaku</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="dilengkapi sertifikat kesehatan ikan domestik" target="pasal 4 permen kp nomor 5 tahun 2005">
+  <data key="d4">7.0</data>
+  <data key="d5">Ketentuan materi muatan dalam Pasal 4</data>
+  <data key="d6">muatan regulasi</data>
+  <data key="d7">flat_anchoring</data>
+</edge>
+<edge source="pasal 7 ayat (1) uu nomor 15 tahun 2002" target="melaporkan dan menyerahkan media pembawa">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 7 ayat (1) mengatur kewajiban melaporkan dan menyerahkan media pembawa.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+</edge>
+<edge source="pasal 7 ayat (1) uu nomor 15 tahun 2002" target="melaksanakan tindakan karantina">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 7 ayat (1) mengatur pelaksanaan tindakan karantina.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+</edge>
+<edge source="pasal 4 uu nomor 15 tahun 2002" target="pasal 7 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 7 ayat (2) merujuk pada Pasal 4.</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+</edge>
+<edge source="pasal 4 uu nomor 15 tahun 2002" target="pasal 7 ayat (2) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 7 ayat (2) huruf a merujuk pada Pasal 4.</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+</edge>
+<edge source="pasal 4 uu nomor 15 tahun 2002" target="pasal 7 ayat (2) huruf b uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 7 ayat (2) huruf b merujuk pada Pasal 4.</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+</edge>
+<edge source="pemilik" target="melaporkan dan menyerahkan media pembawa">
+  <data key="d4">11.0</data>
+  <data key="d5">Pemilik wajib melaporkan dan menyerahkan media pembawa.</data>
+  <data key="d6">subjek kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+</edge>
+<edge source="pemilik" target="barang bawaan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pemilik memiliki barang bawaan.</data>
+  <data key="d6">kepemilikan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+</edge>
+<edge source="pemilik" target="barang muatan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pemilik memiliki barang muatan.</data>
+  <data key="d6">kepemilikan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+</edge>
+<edge source="pemilik" target="kiriman pos">
+  <data key="d4">9.0</data>
+  <data key="d5">Pemilik memiliki kiriman pos.</data>
+  <data key="d6">kepemilikan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0009</data>
+</edge>
+<edge source="pemilik" target="pasal 17 uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 17 mengatur kewajiban pemilik barang.</data>
+  <data key="d6">subjek kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="barang bawaan" target="pengambilan sampel">
+  <data key="d4">8.0</data>
+  <data key="d5">Pengambilan sampel barang bawaan dilakukan di tempat pengeluaran.</data>
+  <data key="d6">lokasi pengambilan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="barang bawaan" target="pasal 17 uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Barang bawaan termasuk dalam kewajiban pelaporan.</data>
+  <data key="d6">objek kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="barang muatan" target="pengambilan sampel">
+  <data key="d4">8.0</data>
+  <data key="d5">Pengambilan sampel barang muatan dilakukan di instalasi karantina ikan.</data>
+  <data key="d6">lokasi pengambilan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="barang muatan" target="pasal 17 uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Barang muatan termasuk dalam kewajiban pelaporan.</data>
+  <data key="d6">objek kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="kiriman pos" target="pengambilan sampel">
+  <data key="d4">8.0</data>
+  <data key="d5">Pengambilan sampel kiriman pos dilakukan di instalasi karantina ikan.</data>
+  <data key="d6">lokasi pengambilan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="kiriman pos" target="pasal 17 uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Kiriman pos termasuk dalam kewajiban pelaporan.</data>
+  <data key="d6">objek kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="melaporkan dan menyerahkan media pembawa" target="pasal 16 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 16 ayat (1) mewajibkan pelaporan dan penyerahan.</data>
+  <data key="d6">kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="pasal 7 ayat (2) huruf a uu nomor 15 tahun 2002" target="pasal 8 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 8 ayat (1) merujuk pada Pasal 7 ayat (2) huruf a.</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+</edge>
+<edge source="tindakan karantina" target="pasal 9 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">11.0</data>
+  <data key="d5">Pasal 9 ayat (1) mendefinisikan jenis tindakan karantina.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+</edge>
+<edge source="tindakan karantina" target="pasal 9 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 9 ayat (2) mengatur lokasi tindakan karantina.</data>
+  <data key="d6">lokasi tindakan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+</edge>
+<edge source="tindakan karantina" target="pasal 10 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 10 ayat (4) menetapkan Tindakan Karantina pada kelebihan media.</data>
+  <data key="d6">pengenaan tindakan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+</edge>
+<edge source="tindakan karantina" target="pasal 12 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 12 ayat (1) mengatur waktu pelaksanaan Tindakan Karantina.</data>
+  <data key="d6">pengaturan waktu</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="tindakan karantina" target="pasal 20 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Biaya tindakan karantina dibebankan kepada pemilik.</data>
+  <data key="d6">objek biaya</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+</edge>
+<edge source="instalasi karantina ikan" target="pasal 9 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">11.0</data>
+  <data key="d5">Pasal 9 ayat (2) menetapkan lokasi di instalasi karantina ikan.</data>
+  <data key="d6">lokasi pelaksanaan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+</edge>
+<edge source="instalasi karantina ikan" target="pasal 9 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 9 ayat (3) mendefinisikan instalasi karantina ikan.</data>
+  <data key="d6">definisi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="instalasi karantina ikan" target="larangan pemindahtempatan">
+  <data key="d4">9.0</data>
+  <data key="d5">Media pembawa dilarang dipindahtempatkan dari instalasi karantina ikan.</data>
+  <data key="d6">lokasi larangan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="pasal 8 ayat (1) uu nomor 15 tahun 2002" target="pasal 8 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">7.0</data>
+  <data key="d5">Pasal 8 ayat (1) dan (2) mengatur kondisi pemenuhan syarat.</data>
+  <data key="d6">hubungan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0010</data>
+</edge>
+<edge source="pasal 9 ayat (3) uu nomor 15 tahun 2002" target="pasal 11 ayat (1) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (1) huruf a merujuk pada hasil pemeriksaan di Pasal 9 ayat (3).</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="pasal 9 ayat (3) uu nomor 15 tahun 2002" target="pasal 11 ayat (1) huruf b uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (1) huruf b merujuk pada hasil pemeriksaan di Pasal 9 ayat (3).</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="pasal 9 ayat (3) uu nomor 15 tahun 2002" target="pasal 11 ayat (1) huruf c uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (1) huruf c merujuk pada hasil pemeriksaan di Pasal 9 ayat (3).</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="pasal 9 ayat (3) uu nomor 15 tahun 2002" target="pasal 11 ayat (2) huruf a uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (2) huruf a merujuk pada hasil pemeriksaan di Pasal 9 ayat (3).</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="pasal 9 ayat (3) uu nomor 15 tahun 2002" target="pasal 11 ayat (2) huruf b uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (2) huruf b merujuk pada hasil pemeriksaan di Pasal 9 ayat (3).</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="pasal 9 ayat (4) uu nomor 15 tahun 2002" target="pemeriksaan klinis">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 9 ayat (4) mencakup pemeriksaan secara klinis.</data>
+  <data key="d6">metode pemeriksaan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="pasal 9 ayat (4) uu nomor 15 tahun 2002" target="pemeriksaan laboratoris">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 9 ayat (4) mencakup pemeriksaan secara laboratoris.</data>
+  <data key="d6">metode pemeriksaan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="pasal 9 ayat (5) uu nomor 15 tahun 2002" target="pengambilan sampel">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 9 ayat (5) mengatur tata cara pengambilan sampel.</data>
+  <data key="d6">prosedur</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="pasal 9 ayat (6) uu nomor 15 tahun 2002" target="larangan pemindahtempatan">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 9 ayat (6) melarang pemindahtempatan media pembawa.</data>
+  <data key="d6">larangan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="pasal 9 ayat (6) uu nomor 15 tahun 2002" target="larangan dipindahtangankan">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 9 ayat (6) melarang dipindahtangankan media pembawa.</data>
+  <data key="d6">larangan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="pasal 9 ayat (6) uu nomor 15 tahun 2002" target="larangan ditukar">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 9 ayat (6) melarang ditukar media pembawa.</data>
+  <data key="d6">larangan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0011</data>
+</edge>
+<edge source="pasal 10 ayat (1) uu nomor 15 tahun 2002" target="surat permohonan pemeriksaan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 10 ayat (1) merujuk pada Surat Permohonan Pemeriksaan.</data>
+  <data key="d6">rujukan dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+</edge>
+<edge source="pasal 10 ayat (2) uu nomor 15 tahun 2002" target="kewajiban mengajukan permohonan ulang">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 10 ayat (2) mewajibkan Kewajiban Mengajukan Permohonan Ulang.</data>
+  <data key="d6">pengenaan kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+</edge>
+<edge source="pasal 10 ayat (3) uu nomor 15 tahun 2002" target="kelebihan jumlah media pembawa">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 10 ayat (3) mengatur pengecualian Kelebihan Jumlah Media Pembawa.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+</edge>
+<edge source="pasal 10 ayat (5) uu nomor 15 tahun 2002" target="penolakan">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 10 ayat (5) menetapkan Penolakan jika melebihi batas.</data>
+  <data key="d6">pengenaan sanksi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+</edge>
+<edge source="pasal 10 ayat (5) uu nomor 15 tahun 2002" target="kelebihan jumlah media pembawa">
+  <data key="d4">9.0</data>
+  <data key="d5">Penolakan diberikan jika Kelebihan Jumlah Media Pembawa melebihi 5%.</data>
+  <data key="d6">sanksi atas pelanggaran</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0012</data>
+</edge>
+<edge source="kuasanya" target="pasal 15 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 15 ayat (3) mengatur kewajiban kuasanya pemilik.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="kuasanya" target="pasal 20 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Biaya karantina dibebankan kepada Kuasanya pemilik.</data>
+  <data key="d6">kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="penolakan" target="pasal 13 ayat (5) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 13 ayat (5) mengatur tindakan Penolakan.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="penolakan" target="pasal 13 ayat (6) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 13 ayat (6) mengatur tindakan Penolakan.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="penolakan" target="pasal 15 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 15 ayat (1) menetapkan penolakan jika dokumen tidak lengkap.</data>
+  <data key="d6">pengenaan sanksi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="penolakan" target="pasal 15 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 15 ayat (2) menetapkan penolakan jika dokumen tidak lengkap.</data>
+  <data key="d6">pengenaan sanksi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="pasal 11 ayat (1) huruf b uu nomor 15 tahun 2002" target="hpik golongan i">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (1) huruf b mengatur media pembawa yang tertular HPIK Golongan I.</data>
+  <data key="d6">kondisi pelanggaran</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="pasal 11 ayat (1) huruf b uu nomor 15 tahun 2002" target="pemusnahan">
+  <data key="d4">11.0</data>
+  <data key="d5">Pasal 11 ayat (1) huruf b mewajibkan pemusnahan.</data>
+  <data key="d6">kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="pasal 11 ayat (1) huruf c uu nomor 15 tahun 2002" target="hpik golongan ii">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (1) huruf c mengatur media pembawa yang tertular HPIK Golongan II.</data>
+  <data key="d6">kondisi pelanggaran</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="pasal 11 ayat (1) huruf c uu nomor 15 tahun 2002" target="pemberian perlakuan">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 11 ayat (1) huruf c mewajibkan pemberian perlakuan.</data>
+  <data key="d6">kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="pasal 11 ayat (1) huruf c uu nomor 15 tahun 2002" target="perlakuan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (1) huruf c mengatur pemberian perlakuan.</data>
+  <data key="d6">pengaturan tindakan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="pasal 11 ayat (2) huruf b uu nomor 15 tahun 2002" target="hpik golongan i">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (2) huruf b mengatur media pembawa yang tertular HPIK Golongan I.</data>
+  <data key="d6">kondisi pelanggaran</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="pasal 11 ayat (2) huruf b uu nomor 15 tahun 2002" target="pemusnahan">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 11 ayat (2) huruf b mewajibkan pemusnahan.</data>
+  <data key="d6">kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0013</data>
+</edge>
+<edge source="hama dan penyakit ikan" target="pasal 11 permen kp nomor 5 tahun 2005">
+  <data key="d4">7.0</data>
+  <data key="d5">Ketentuan materi muatan dalam Pasal 11</data>
+  <data key="d6">muatan regulasi</data>
+  <data key="d7">flat_anchoring</data>
+</edge>
+<edge source="pembebasan" target="pasal 11 permen kp nomor 5 tahun 2005">
+  <data key="d4">7.0</data>
+  <data key="d5">Ketentuan materi muatan dalam Pasal 11</data>
+  <data key="d6">muatan regulasi</data>
+  <data key="d7">flat_anchoring</data>
+</edge>
+<edge source="pemusnahan" target="pasal 11 ayat (3) huruf b uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 11 ayat (3) huruf b mengatur pemusnahan.</data>
+  <data key="d6">pengaturan sanksi/tindakan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="pemusnahan" target="pasal 18 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 18 ayat (2) mengatur pelaksanaan pemusnahan.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+</edge>
+<edge source="pasal 12 ayat (1) uu nomor 15 tahun 2002" target="pasal 9 uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 12 ayat (1) merujuk pada tindakan karantina di Pasal 9.</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0014</data>
+</edge>
+<edge source="pasal 12 ayat (1) uu nomor 15 tahun 2002" target="jangka waktu pelaksanaan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 12 ayat (1) menetapkan jangka waktu pelaksanaan.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+</edge>
+<edge source="pasal 12 ayat (1) uu nomor 15 tahun 2002" target="pasal 12 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 12 ayat (2) merujuk pada jangka waktu di ayat (1).</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+</edge>
+<edge source="pemeriksaan klinis dan/atau laboratoris" target="pasal 12 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Perpanjangan didasarkan pada hasil pemeriksaan klinis dan/atau laboratoris.</data>
+  <data key="d6">dasar perpanjangan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+</edge>
+<edge source="pasal 13 ayat (1) uu nomor 15 tahun 2002" target="pemeriksaan ulang">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 13 ayat (1) mengatur kewajiban pemeriksaan ulang.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+</edge>
+<edge source="pasal 13 ayat (1) uu nomor 15 tahun 2002" target="dokumen karantina">
+  <data key="d4">8.0</data>
+  <data key="d5">Pemeriksaan ulang mengecek kesesuaian dengan dokumen karantina.</data>
+  <data key="d6">objek pemeriksaan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+</edge>
+<edge source="pemeriksaan ulang" target="pasal 13 ayat (2) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 13 ayat (2) mengatur kuantitas pemeriksaan ulang.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+</edge>
+<edge source="pemeriksaan ulang" target="pasal 13 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 13 ayat (3) mengatur batas waktu pemeriksaan ulang.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0015</data>
+</edge>
+<edge source="dokumen karantina" target="tindakan pemeriksaan ulang">
+  <data key="d4">9.0</data>
+  <data key="d5">Tindakan Pemeriksaan Ulang dilakukan terhadap Dokumen Karantina.</data>
+  <data key="d6">objek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="dokumen karantina" target="pasal 18 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Penahanan dilakukan karena belum dilengkapi Dokumen Karantina.</data>
+  <data key="d6">kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="pasal 13 ayat (3) uu nomor 15 tahun 2002" target="tindakan pemeriksaan ulang">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 13 ayat (3) mengatur waktu Tindakan Pemeriksaan Ulang.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="pasal 14 uu nomor 15 tahun 2002" target="pengemasan kembali">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 14 mengatur kewajiban Pengemasan Kembali.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0016</data>
+</edge>
+<edge source="pasal 15 ayat (1) uu nomor 15 tahun 2002" target="pasal 15 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 15 ayat (3) merujuk pada ayat (1).</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="pasal 15 ayat (2) uu nomor 15 tahun 2002" target="pasal 15 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 15 ayat (3) merujuk pada ayat (2).</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="pasal 15 ayat (3) uu nomor 15 tahun 2002" target="tindakan pemusnahan">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 15 ayat (3) menetapkan tindakan pemusnahan.</data>
+  <data key="d6">pengenaan sanksi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0017</data>
+</edge>
+<edge source="pasal 16 ayat (3) uu nomor 15 tahun 2002" target="pemeriksaan secara visual">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 16 ayat (3) mengatur kewajiban pemeriksaan secara visual.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="pasal 16 ayat (3) uu nomor 15 tahun 2002" target="pasal 18 ayat (1) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 18 ayat (1) merujuk pada hasil pemeriksaan di Pasal 16 ayat (3).</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="pasal 16 ayat (3) uu nomor 15 tahun 2002" target="pasal 20 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 20 ayat (3) merujuk pada Pasal 16 ayat (3).</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+</edge>
+<edge source="pasal 17 uu nomor 15 tahun 2002" target="pelaporan dan penyerahan media pembawa">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 17 mengatur kewajiban pelaporan dan penyerahan.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="pasal 18 ayat (1) uu nomor 15 tahun 2002" target="surat keterangan lalu lintas ikan/produk perikanan">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 18 ayat (1) mengatur penerbitan SKLI.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0018</data>
+</edge>
+<edge source="surat keterangan lalu lintas ikan/produk perikanan" target="dilalulintaskan">
+  <data key="d4">10.0</data>
+  <data key="d5">Surat Keterangan Lalu Lintas Ikan/Produk Perikanan menyatakan media pembawa dapat dilalulintaskan.</data>
+  <data key="d6">fungsi dokumen</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+</edge>
+<edge source="surat keterangan lalu lintas ikan/produk perikanan" target="pasal 18 ayat (3) uu nomor 15 tahun 2002">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 18 ayat (3) mendefinisikan Surat Keterangan Lalu Lintas Ikan/Produk Perikanan.</data>
+  <data key="d6">definisi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+</edge>
+<edge source="pasal 18 ayat (1) huruf b uu nomor 15 tahun 2002" target="surat penolakan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 18 ayat (1) huruf b mengatur penerbitan Surat Penolakan.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+</edge>
+<edge source="pasal 18 ayat (2) uu nomor 15 tahun 2002" target="surat penolakan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 18 ayat (2) mengatur tindak lanjut setelah diterbitkannya Surat Penolakan.</data>
+  <data key="d6">tindak lanjut</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+</edge>
+<edge source="pasal 18 ayat (2) uu nomor 15 tahun 2002" target="pemilik/kuasa">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 18 ayat (2) mengatur kondisi jika tidak diurus oleh Pemilik/Kuasa.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0019</data>
+</edge>
+<edge source="surat penahanan sementara" target="pasal 18 ayat (4) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 18 ayat (4) mengatur tentang Surat Penahanan Sementara.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="surat penolakan" target="pasal 18 ayat (5) uu nomor 15 tahun 2002">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 18 ayat (5) mengatur tentang Surat Penolakan.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="pasal 19 uu nomor 15 tahun 2002" target="ganti rugi">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 19 mengatur mengenai ganti rugi.</data>
+  <data key="d6">pengaturan</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="pasal 20 ayat (2) uu nomor 15 tahun 2002" target="penerimaan negara bukan pajak">
+  <data key="d4">10.0</data>
+  <data key="d5">Biaya karantina merupakan Penerimaan Negara Bukan Pajak.</data>
+  <data key="d6">klasifikasi</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="pasal 20 ayat (2) uu nomor 15 tahun 2002" target="kas negara">
+  <data key="d4">11.0</data>
+  <data key="d5">Penerimaan Negara Bukan Pajak wajib disetor ke Kas Negara.</data>
+  <data key="d6">kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0020</data>
+</edge>
+<edge source="pasal 20 ayat (3) uu nomor 15 tahun 2002" target="pemeriksaan media pembawa secara visual">
+  <data key="d4">9.0</data>
+  <data key="d5">Pemeriksaan visual tidak dikenakan biaya.</data>
+  <data key="d6">pengecualian biaya</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+</edge>
+<edge source="pasal 21 uu nomor 15 tahun 2002" target="menteri">
+  <data key="d4">10.0</data>
+  <data key="d5">Menteri berwenang menetapkan kewajiban tambahan.</data>
+  <data key="d6">hak wewenang</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+</edge>
+<edge source="pasal 21 uu nomor 15 tahun 2002" target="kewajiban tambahan">
+  <data key="d4">9.0</data>
+  <data key="d5">Menteri dapat menetapkan kewajiban tambahan.</data>
+  <data key="d6">pengaturan kewajiban</data>
+  <data key="d7">PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005__chunk-0021</data>
+</edge>
+</graph></graphml>

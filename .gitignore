@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Large vector databases (>100MB GitHub limit — tetap disimpan di laptop & HPC)
+**/vdb_entities.json
+**/vdb_chunks.json
+
+# Runtime logs
+*.log
+logs/*.out
+logs/*.err

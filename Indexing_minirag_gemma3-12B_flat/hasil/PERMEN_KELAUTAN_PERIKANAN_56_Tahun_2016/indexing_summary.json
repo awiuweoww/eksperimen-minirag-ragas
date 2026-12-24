@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-12-24T13:40:33.300842",
+  "mode": "flat_1_layer_per_dokumen",
+  "dokumen": "PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016",
+  "doc_title": "Permen KP Nomor 56 Tahun 2016",
+  "doc_canonical_id": "permen kp nomor 56 tahun 2016",
+  "llm_model": "gemma3:12b",
+  "embed_model": "bge-m3:latest",
+  "total_chunks": 10,
+  "total_nodes": 80,
+  "total_edges": 104,
+  "isolated_nodes": 0,
+  "duration_seconds": 13.8,
+  "duration_minutes": 0.23
+}

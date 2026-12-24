@@ -1,0 +1,56 @@
+[
+  {
+    "dokumen": "UU_Nomor_31_Tahun_2004",
+    "peraturan_id": "uu/2004/31",
+    "induk_id": "uu/2004/31",
+    "total_chunks": 96,
+    "substantive_chunks_l2": 87,
+    "non_norma_skipped": 9,
+    "file_path": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Indexing_minirag_gemma3-12B_hierarki/proses/3_persiapan_chunk_berjangkar/hasil/UU_Nomor_31_Tahun_2004/chunks_berjangkar.json"
+  },
+  {
+    "dokumen": "UU_Nomor_45_Tahun_2009",
+    "peraturan_id": "uu/2009/45",
+    "induk_id": "uu/2004/31",
+    "total_chunks": 66,
+    "substantive_chunks_l2": 58,
+    "non_norma_skipped": 8,
+    "file_path": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Indexing_minirag_gemma3-12B_hierarki/proses/3_persiapan_chunk_berjangkar/hasil/UU_Nomor_45_Tahun_2009/chunks_berjangkar.json"
+  },
+  {
+    "dokumen": "UU_Nomor_1_Tahun_2023",
+    "peraturan_id": "uu/2023/1",
+    "induk_id": "uu/2023/1",
+    "total_chunks": 446,
+    "substantive_chunks_l2": 420,
+    "non_norma_skipped": 26,
+    "file_path": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Indexing_minirag_gemma3-12B_hierarki/proses/3_persiapan_chunk_berjangkar/hasil/UU_Nomor_1_Tahun_2023/chunks_berjangkar.json"
+  },
+  {
+    "dokumen": "UU_Darurat_12_Tahun_1951",
+    "peraturan_id": "uu-drt/1951/12",
+    "induk_id": "uu-drt/1951/12",
+    "total_chunks": 6,
+    "substantive_chunks_l2": 5,
+    "non_norma_skipped": 1,
+    "file_path": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Indexing_minirag_gemma3-12B_hierarki/proses/3_persiapan_chunk_berjangkar/hasil/UU_Darurat_12_Tahun_1951/chunks_berjangkar.json"
+  },
+  {
+    "dokumen": "PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005",
+    "peraturan_id": "permen-kp/2005/5",
+    "induk_id": "permen-kp/2005/5",
+    "total_chunks": 21,
+    "substantive_chunks_l2": 17,
+    "non_norma_skipped": 4,
+    "file_path": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Indexing_minirag_gemma3-12B_hierarki/proses/3_persiapan_chunk_berjangkar/hasil/PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005/chunks_berjangkar.json"
+  },
+  {
+    "dokumen": "PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016",
+    "peraturan_id": "permen-kp/2016/56",
+    "induk_id": "permen-kp/2016/56",
+    "total_chunks": 10,
+    "substantive_chunks_l2": 7,
+    "non_norma_skipped": 3,
+    "file_path": "/home/chandreu/brin-2026/eksperimen-minirag-ragas/Indexing_minirag_gemma3-12B_hierarki/proses/3_persiapan_chunk_berjangkar/hasil/PERMEN_KELAUTAN_PERIKANAN_56_Tahun_2016/chunks_berjangkar.json"
+  }
+]

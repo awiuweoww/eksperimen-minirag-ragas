@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-22T18:48:32.593158",
+  "mode": "flat_1_layer_per_dokumen",
+  "dokumen": "UU_Darurat_12_Tahun_1951",
+  "doc_title": "UU Darurat Nomor 12 Tahun 1951",
+  "doc_canonical_id": "uu darurat nomor 12 tahun 1951",
+  "llm_model": "gemma4:12b",
+  "embed_model": "bge-m3:latest",
+  "total_chunks": 6,
+  "total_nodes": 60,
+  "total_edges": 64,
+  "isolated_nodes": 0,
+  "sum_chunk_llm_seconds": 398.17
+}

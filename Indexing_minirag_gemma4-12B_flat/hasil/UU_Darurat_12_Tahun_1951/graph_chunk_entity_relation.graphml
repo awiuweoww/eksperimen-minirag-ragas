@@ -1,0 +1,754 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d6" for="edge" attr.name="keywords" attr.type="string"/>
+<key id="d5" for="edge" attr.name="description" attr.type="string"/>
+<key id="d4" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d3" for="node" attr.name="entity_type" attr.type="string"/>
+<key id="d2" for="node" attr.name="entity_name" attr.type="string"/>
+<key id="d1" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d0" for="node" attr.name="description" attr.type="string"/>
+<graph edgedefault="undirected"><node id="uu darurat nomor 12 tahun 1951">
+  <data key="d0">Undang-Undang Darurat Nomor 12 Tahun 1951 tentang Mengubah Ordonnantie Tijdelijke Bijzondere Strafbepalingen dan Undang-Undang RI Dahulu Nr 8 Tahun 1948 (Senjata Api dan Bahan Peledak). &lt;SEP&gt; Undang-undang darurat yang mengubah Ordonnantie Tijdelijke Byzondere Strafbepalingen dan Undang-undang R.I. dahulu No. 8 tahun 1948. &lt;SEP&gt; Undang-undang darurat yang mengatur tentang kepemilikan dan penggunaan senjata api, amunisi, dan bahan peledak. &lt;SEP&gt; Undang-undang darurat yang mengatur tentang bahan peledak dan senjata. &lt;SEP&gt; Undang-undang Darurat yang mengatur tentang senjata dan tindak pidana terkait. &lt;SEP&gt; Undang-undang Darurat yang mengatur tentang senjata api, munisi, dan bahan peledak. &lt;SEP&gt; Undang-undang Darurat yang ditetapkan pada 1 September 1951.</data>
+  <data key="d1">doc_root:UU_Darurat_12_Tahun_1951&lt;SEP&gt;UU_Darurat_12_Tahun_1951__chunk-0001&lt;SEP&gt;UU_Darurat_12_Tahun_1951__chunk-0002&lt;SEP&gt;UU_Darurat_12_Tahun_1951__chunk-0003&lt;SEP&gt;UU_Darurat_12_Tahun_1951__chunk-0004&lt;SEP&gt;UU_Darurat_12_Tahun_1951__chunk-0005&lt;SEP&gt;UU_Darurat_12_Tahun_1951__chunk-0006</data>
+  <data key="d2">uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="ordonnantie tijdelijke byzondere strafbepalingen">
+  <data key="d0">Peraturan lama yang disingkat STBL. 1948 No. 17.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0001</data>
+  <data key="d2">ordonnantie tijdelijke byzondere strafbepalingen</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="undang-undang r.i. dahulu no. 8 tahun 1948">
+  <data key="d0">Undang-undang lama yang diubah oleh UU Darurat Nomor 12 Tahun 1951.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0001</data>
+  <data key="d2">undang-undang r.i. dahulu no. 8 tahun 1948</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="undang-undang dasar sementara republik indonesia">
+  <data key="d0">Konstitusi yang menjadi dasar hukum pembentukan peraturan.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0001</data>
+  <data key="d2">undang-undang dasar sementara republik indonesia</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="pasal 1 ayat (1) uu darurat nomor 12 tahun 1951">
+  <data key="d0">Ketentuan pidana bagi orang yang tanpa hak menguasai atau mempergunakan senjata api, amunisi, atau bahan peledak.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+  <data key="d2">pasal 1 ayat (1) uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="barang siapa">
+  <data key="d0">Setiap orang yang melakukan tindakan tanpa hak terkait senjata api, amunisi, atau bahan peledak. &lt;SEP&gt; Subjek hukum yang melakukan tindakan penguasaan senjata tanpa hak.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0002&lt;SEP&gt;UU_Darurat_12_Tahun_1951__chunk-0003</data>
+  <data key="d2">barang siapa</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="senjata api">
+  <data key="d0">Alat senjata yang menggunakan mekanisme api, termasuk yang dijelaskan dalam Peraturan Senjata Api 1936.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+  <data key="d2">senjata api</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="amunisi">
+  <data key="d0">Peluru atau bahan habis pakai untuk senjata api.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+  <data key="d2">amunisi</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="bahan peledak">
+  <data key="d0">Bahan yang dapat meledak atau menyebabkan ledakan.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+  <data key="d2">bahan peledak</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="hukuman mati">
+  <data key="d0">Hukuman pidana berupa kematian.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+  <data key="d2">hukuman mati</data>
+  <data key="d3">sanksi</data>
+</node>
+<node id="hukuman penjara seumur hidup">
+  <data key="d0">Hukuman pidana penjara tanpa batas waktu.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+  <data key="d2">hukuman penjara seumur hidup</data>
+  <data key="d3">sanksi</data>
+</node>
+<node id="hukuman penjara sementara setinggitingginya dua-puluh tahun">
+  <data key="d0">Hukuman pidana penjara dengan durasi maksimal 20 tahun.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+  <data key="d2">hukuman penjara sementara setinggitingginya dua-puluh tahun</data>
+  <data key="d3">sanksi</data>
+</node>
+<node id="pasal 1 ayat (2) uu darurat nomor 12 tahun 1951">
+  <data key="d0">Ketentuan definisi senjata api dan amunisi serta pengecualian barang kuno atau barang ajaib.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+  <data key="d2">pasal 1 ayat (2) uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="peraturan senjata api (vuurwapenregeling : in-, uit-, doorvoer en lossing) 1936">
+  <data key="d0">Peraturan tahun 1936 yang menjadi acuan definisi senjata api dan amunisi.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+  <data key="d2">peraturan senjata api (vuurwapenregeling : in-, uit-, doorvoer en lossing) 1936</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="ordonnantie tanggal 30 mei 1939">
+  <data key="d0">Peraturan yang mengubah Peraturan Senjata Api 1936.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+  <data key="d2">ordonnantie tanggal 30 mei 1939</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="barang kuno">
+  <data key="d0">Senjata yang nyata-nyata mempunyai tujuan sebagai barang koleksi atau sejarah. &lt;SEP&gt; Barang yang nyata-nyata mempunyai tujuan sebagai barang kuno.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0002&lt;SEP&gt;UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">barang kuno</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="barang ajaib (merkwaardigheid)">
+  <data key="d0">Barang yang memiliki keunikan atau sifat ajaib yang bukan sebagai senjata fungsional.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+  <data key="d2">barang ajaib (merkwaardigheid)</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 1 ayat (3) uu darurat nomor 12 tahun 1951">
+  <data key="d0">Ketentuan definisi bahan-bahan peledak.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+  <data key="d2">pasal 1 ayat (3) uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="bahan-bahan peledak">
+  <data key="d0">Barang yang dapat meledak termasuk mesin, bom-bom, bom-bom pembakar, ranjau-ranjau (mijnen), granat-granat tangan, luluhan kimia tunggal (enkelvoudige chemische verbindingen), adukan bahan-bahan peledak (explosieve mengsels), atau bahan-bahan peledak pemasuk (inleidende explosieven).</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+  <data key="d2">bahan-bahan peledak</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="ordonnantie tanggal 18 september 1893">
+  <data key="d0">Peraturan lama yang menjadi rujukan definisi bahan peledak.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+  <data key="d2">ordonnantie tanggal 18 september 1893</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="ordonnantie tanggal 9 mei 1931">
+  <data key="d0">Peraturan yang mengubah Ordonnantie tanggal 18 September 1893.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+  <data key="d2">ordonnantie tanggal 9 mei 1931</data>
+  <data key="d3">dasar_hukum</data>
+</node>
+<node id="munisi">
+  <data key="d0">Barang yang tidak termasuk dalam pengertian bahan-bahan peledak.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+  <data key="d2">munisi</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 2 ayat (1) uu darurat nomor 12 tahun 1951">
+  <data key="d0">Ketentuan pidana bagi penguasaan senjata pemukul, senjata penikam, atau senjata penusuk tanpa hak.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+  <data key="d2">pasal 2 ayat (1) uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="senjata pemukul, senjata penikam, atau senjata penusuk">
+  <data key="d0">Senjata yang disingkat slag-, steek-, of stootwapen.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+  <data key="d2">senjata pemukul, senjata penikam, atau senjata penusuk</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="hukuman penjara setinggi-tingginya sepuluh tahun">
+  <data key="d0">Pidana penjara setinggi-tingginya sepuluh tahun.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+  <data key="d2">hukuman penjara setinggi-tingginya sepuluh tahun</data>
+  <data key="d3">sanksi</data>
+</node>
+<node id="pasal 2 ayat (2) uu darurat nomor 12 tahun 1951">
+  <data key="d0">Ketentuan mengenai pengecualian barang yang tidak termasuk senjata pemukul, penikam, atau penusuk.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">pasal 2 ayat (2) uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="senjata pemukul">
+  <data key="d0">Salah satu jenis senjata yang diatur dalam pasal ini.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">senjata pemukul</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="senjata penikam">
+  <data key="d0">Salah satu jenis senjata yang diatur dalam pasal ini.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">senjata penikam</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="senjata penusuk">
+  <data key="d0">Salah satu jenis senjata yang diatur dalam pasal ini.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">senjata penusuk</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="barang pertanian">
+  <data key="d0">Barang yang nyata-nyata dimaksudkan untuk dipergunakan guna pertanian.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">barang pertanian</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pekerjaan rumah tangga">
+  <data key="d0">Barang yang nyata-nyata dimaksudkan untuk pekerjaan rumah tangga.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">pekerjaan rumah tangga</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="barang pusaka">
+  <data key="d0">Barang yang nyata-nyata mempunyai tujuan sebagai barang pusaka.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">barang pusaka</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="barang ajaib">
+  <data key="d0">Barang yang nyata-nyata mempunyai tujuan sebagai barang ajaib (merkwaardigheid).</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">barang ajaib</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 3 uu darurat nomor 12 tahun 1951">
+  <data key="d0">Ketentuan bahwa perbuatan yang dapat dihukum dipandang sebagai kejahatan.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">pasal 3 uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 4 ayat (1) uu darurat nomor 12 tahun 1951">
+  <data key="d0">Ketentuan penuntutan dan hukuman terhadap pengurus atau wakil badan hukum.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">pasal 4 ayat (1) uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="badan hukum">
+  <data key="d0">Badan hukum yang melakukan perbuatan yang dapat dihukum.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">badan hukum</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="pengurus">
+  <data key="d0">Orang yang bertindak sebagai pengurus badan hukum.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">pengurus</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="wakil setempat">
+  <data key="d0">Orang yang bertindak sebagai wakil setempat badan hukum.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">wakil setempat</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="pasal 4 ayat (2) uu darurat nomor 12 tahun 1951">
+  <data key="d0">Ketentuan mengenai badan hukum yang bertindak sebagai pengurus atau wakil badan hukum lain.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">pasal 4 ayat (2) uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 5 ayat (1) uu darurat nomor 12 tahun 1951">
+  <data key="d0">Ketentuan perampasan barang atau bahan yang digunakan untuk perbuatan yang terancam hukuman. &lt;SEP&gt; Ketentuan mengenai perampasan barang-barang atau bahan-bahan yang terkait dengan tindak pidana.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004&lt;SEP&gt;UU_Darurat_12_Tahun_1951__chunk-0005</data>
+  <data key="d2">pasal 5 ayat (1) uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="barang atau bahan">
+  <data key="d0">Barang atau bahan yang digunakan untuk perbuatan yang terancam hukuman.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">barang atau bahan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="si-tertuduh">
+  <data key="d0">Orang yang didakwa melakukan perbuatan yang terancam hukuman.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+  <data key="d2">si-tertuduh</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="pasal 5 ayat (2) uu darurat nomor 12 tahun 1951">
+  <data key="d0">Ketentuan mengenai perusakan barang yang dirampas kecuali untuk kepentingan Negara.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+  <data key="d2">pasal 5 ayat (2) uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="barang-barang atau bahan-bahan">
+  <data key="d0">Objek yang dapat dirampas atau dirusak jika terkait dengan perbuatan yang terancam hukuman.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+  <data key="d2">barang-barang atau bahan-bahan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="menteri pertahanan">
+  <data key="d0">Pejabat yang dapat memberikan tujuan lain bagi barang yang dirampas untuk kepentingan Negara. &lt;SEP&gt; Jabatan menteri yang menandatangani penetapan.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0005&lt;SEP&gt;UU_Darurat_12_Tahun_1951__chunk-0006</data>
+  <data key="d2">menteri pertahanan</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="kepentingan negara">
+  <data key="d0">Tujuan penggunaan barang yang dirampas selain untuk dirusak.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+  <data key="d2">kepentingan negara</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="pasal 6 ayat (1) uu darurat nomor 12 tahun 1951">
+  <data key="d0">Ketentuan mengenai penunjukan orang-orang untuk mengusut kejahatan senjata api, munisi, dan bahan peledak.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+  <data key="d2">pasal 6 ayat (1) uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pegawai pengusut">
+  <data key="d0">Orang-orang yang diserahi untuk mengusut perbuatan-perbuatan yang dapat dihukum.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+  <data key="d2">pegawai pengusut</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="pasal 6 ayat (2) uu darurat nomor 12 tahun 1951">
+  <data key="d0">Ketentuan mengenai hak pegawai pengusut untuk memasuki tempat tertentu.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+  <data key="d2">pasal 6 ayat (2) uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="hak memasuki tempat">
+  <data key="d0">Hak pegawai pengusut untuk memasuki tempat yang dianggap perlu untuk menjalankan tugas.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+  <data key="d2">hak memasuki tempat</data>
+  <data key="d3">hak</data>
+</node>
+<node id="alat kekuasaan">
+  <data key="d0">Sarana bantuan yang dapat diminta jika pegawai pengusut dihalangi memasuki tempat.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+  <data key="d2">alat kekuasaan</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="ketentuan terakhir uu darurat nomor 12 tahun 1951">
+  <data key="d0">Ketentuan yang menyatakan bahwa peraturan yang bertentangan dengan UU Darurat ini tidak berlaku.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+  <data key="d2">ketentuan terakhir uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="pasal 6 uu darurat nomor 12 tahun 1951">
+  <data key="d0">Ketentuan mengenai pembatalan peraturan yang bertentangan dengan UU Darurat.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+  <data key="d2">pasal 6 uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<node id="setiap orang">
+  <data key="d0">Subjek hukum yang diharapkan mengetahui pengundangan undang-undang.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+  <data key="d2">setiap orang</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="lembaran negara republik indonesia">
+  <data key="d0">Media resmi pengundangan undang-undang.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+  <data key="d2">lembaran negara republik indonesia</data>
+  <data key="d3">konsep</data>
+</node>
+<node id="presiden republik indonesia">
+  <data key="d0">Jabatan kepala negara yang menetapkan undang-undang.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+  <data key="d2">presiden republik indonesia</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="perdana menteri">
+  <data key="d0">Jabatan kepala pemerintahan yang menandatangani penetapan.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+  <data key="d2">perdana menteri</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="menteri dalam negeri">
+  <data key="d0">Jabatan menteri yang menandatangani penetapan.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+  <data key="d2">menteri dalam negeri</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="menteri kehakiman">
+  <data key="d0">Jabatan menteri yang menandatangani penetapan dan pengundangan.</data>
+  <data key="d1">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+  <data key="d2">menteri kehakiman</data>
+  <data key="d3">pihak</data>
+</node>
+<node id="pasal 1 uu darurat nomor 12 tahun 1951">
+  <data key="d0">Pasal dalam struktur peraturan uu darurat nomor 12 tahun 1951</data>
+  <data key="d1">legal_anchoring</data>
+  <data key="d2">pasal 1 uu darurat nomor 12 tahun 1951</data>
+  <data key="d3">struktur</data>
+</node>
+<edge source="uu darurat nomor 12 tahun 1951" target="ordonnantie tijdelijke byzondere strafbepalingen">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Darurat Nomor 12 Tahun 1951 mengubah Ordonnantie Tijdelijke Byzondere Strafbepalingen.</data>
+  <data key="d6">perubahan peraturan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0001</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="undang-undang r.i. dahulu no. 8 tahun 1948">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Darurat Nomor 12 Tahun 1951 mengubah Undang-undang R.I. dahulu No. 8 tahun 1948.</data>
+  <data key="d6">perubahan peraturan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0001</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="undang-undang dasar sementara republik indonesia">
+  <data key="d4">9.0</data>
+  <data key="d5">UU Darurat Nomor 12 Tahun 1951 mengacu pada pasal-pasal dalam Undang-undang Dasar Sementara Republik Indonesia.</data>
+  <data key="d6">dasar hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0001</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="pasal 1 ayat (1) uu darurat nomor 12 tahun 1951">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Darurat Nomor 12 Tahun 1951 memuat Pasal 1 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="pasal 1 ayat (2) uu darurat nomor 12 tahun 1951">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Darurat Nomor 12 Tahun 1951 memuat Pasal 1 ayat (2).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="pasal 1 ayat (3) uu darurat nomor 12 tahun 1951">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Darurat Nomor 12 Tahun 1951 memuat Pasal 1 ayat (3).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="pasal 2 ayat (1) uu darurat nomor 12 tahun 1951">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Darurat Nomor 12 Tahun 1951 memuat Pasal 2 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="pasal 3 uu darurat nomor 12 tahun 1951">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Darurat Nomor 12 Tahun 1951 memuat Pasal 3.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="pasal 5 ayat (1) uu darurat nomor 12 tahun 1951">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Darurat Nomor 12 Tahun 1951 memuat Pasal 5 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="pasal 5 ayat (2) uu darurat nomor 12 tahun 1951">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Darurat Nomor 12 Tahun 1951 memuat Pasal 5 ayat (2).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="pasal 6 ayat (1) uu darurat nomor 12 tahun 1951">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Darurat Nomor 12 Tahun 1951 memuat Pasal 6 ayat (1).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="pasal 6 ayat (2) uu darurat nomor 12 tahun 1951">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Darurat Nomor 12 Tahun 1951 memuat Pasal 6 ayat (2).</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="ketentuan terakhir uu darurat nomor 12 tahun 1951">
+  <data key="d4">10.0</data>
+  <data key="d5">Ketentuan terakhir menyatakan peraturan yang bertentangan tidak berlaku.</data>
+  <data key="d6">kekuatan hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="pasal 6 uu darurat nomor 12 tahun 1951">
+  <data key="d4">10.0</data>
+  <data key="d5">UU Darurat Nomor 12 Tahun 1951 memuat Pasal 6.</data>
+  <data key="d6">hierarki peraturan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="presiden republik indonesia">
+  <data key="d4">10.0</data>
+  <data key="d5">Presiden Republik Indonesia menetapkan UU Darurat Nomor 12 Tahun 1951.</data>
+  <data key="d6">penetapan hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="perdana menteri">
+  <data key="d4">10.0</data>
+  <data key="d5">Perdana Menteri menandatangani penetapan UU Darurat Nomor 12 Tahun 1951.</data>
+  <data key="d6">penetapan hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="menteri dalam negeri">
+  <data key="d4">10.0</data>
+  <data key="d5">Menteri Dalam Negeri menandatangani penetapan UU Darurat Nomor 12 Tahun 1951.</data>
+  <data key="d6">penetapan hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="menteri pertahanan">
+  <data key="d4">10.0</data>
+  <data key="d5">Menteri Pertahanan menandatangani penetapan UU Darurat Nomor 12 Tahun 1951.</data>
+  <data key="d6">penetapan hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="menteri kehakiman">
+  <data key="d4">10.0</data>
+  <data key="d5">Menteri Kehakiman menandatangani penetapan dan pengundangan UU Darurat Nomor 12 Tahun 1951.</data>
+  <data key="d6">penetapan hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+</edge>
+<edge source="uu darurat nomor 12 tahun 1951" target="pasal 1 uu darurat nomor 12 tahun 1951">
+  <data key="d4">10.0</data>
+  <data key="d5">uu darurat nomor 12 tahun 1951 memuat ketentuan pasal 1 uu darurat nomor 12 tahun 1951</data>
+  <data key="d6">struktur peraturan</data>
+  <data key="d7">legal_anchoring</data>
+</edge>
+<edge source="pasal 1 ayat (1) uu darurat nomor 12 tahun 1951" target="barang siapa">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (1) mengatur tindakan yang dilakukan oleh Barang Siapa.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+</edge>
+<edge source="pasal 1 ayat (1) uu darurat nomor 12 tahun 1951" target="senjata api">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (1) mengatur larangan penguasaan Senjata Api.</data>
+  <data key="d6">objek hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+</edge>
+<edge source="pasal 1 ayat (1) uu darurat nomor 12 tahun 1951" target="amunisi">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (1) mengatur larangan penguasaan Amunisi.</data>
+  <data key="d6">objek hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+</edge>
+<edge source="pasal 1 ayat (1) uu darurat nomor 12 tahun 1951" target="bahan peledak">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (1) mengatur larangan penguasaan Bahan Peledak.</data>
+  <data key="d6">objek hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+</edge>
+<edge source="pasal 1 ayat (1) uu darurat nomor 12 tahun 1951" target="hukuman mati">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 1 ayat (1) mengancam dengan Hukuman Mati.</data>
+  <data key="d6">pengenaan sanksi</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+</edge>
+<edge source="pasal 1 ayat (1) uu darurat nomor 12 tahun 1951" target="hukuman penjara seumur hidup">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 1 ayat (1) mengancam dengan Hukuman Penjara Seumur Hidup.</data>
+  <data key="d6">pengenaan sanksi</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+</edge>
+<edge source="pasal 1 ayat (1) uu darurat nomor 12 tahun 1951" target="hukuman penjara sementara setinggitingginya dua-puluh tahun">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 1 ayat (1) mengancam dengan Hukuman Penjara Sementara Setinggitingginya Dua-Puluh Tahun.</data>
+  <data key="d6">pengenaan sanksi</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+</edge>
+<edge source="barang siapa" target="pasal 2 ayat (1) uu darurat nomor 12 tahun 1951">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 2 ayat (1) mengatur tindakan Barang Siapa.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+</edge>
+<edge source="senjata api" target="pasal 1 ayat (2) uu darurat nomor 12 tahun 1951">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (2) memberikan definisi Senjata Api.</data>
+  <data key="d6">definisi hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+</edge>
+<edge source="amunisi" target="pasal 1 ayat (2) uu darurat nomor 12 tahun 1951">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (2) memberikan definisi Amunisi.</data>
+  <data key="d6">definisi hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+</edge>
+<edge source="pasal 1 ayat (2) uu darurat nomor 12 tahun 1951" target="peraturan senjata api (vuurwapenregeling : in-, uit-, doorvoer en lossing) 1936">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (2) merujuk pada Peraturan Senjata Api 1936.</data>
+  <data key="d6">rujukan dasar hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+</edge>
+<edge source="pasal 1 ayat (2) uu darurat nomor 12 tahun 1951" target="barang kuno">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 1 ayat (2) mengecualikan Barang Kuno.</data>
+  <data key="d6">pengecualian</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+</edge>
+<edge source="pasal 1 ayat (2) uu darurat nomor 12 tahun 1951" target="barang ajaib (merkwaardigheid)">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 1 ayat (2) mengecualikan Barang Ajaib (Merkwaardigheid).</data>
+  <data key="d6">pengecualian</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0002</data>
+</edge>
+<edge source="ordonnantie tanggal 30 mei 1939" target="pasal 1 uu darurat nomor 12 tahun 1951">
+  <data key="d4">7.0</data>
+  <data key="d5">Ketentuan materi muatan dalam Pasal 1</data>
+  <data key="d6">muatan regulasi</data>
+  <data key="d7">flat_anchoring</data>
+</edge>
+<edge source="barang kuno" target="pasal 2 ayat (2) uu darurat nomor 12 tahun 1951">
+  <data key="d4">8.0</data>
+  <data key="d5">Barang kuno dikecualikan dari definisi senjata.</data>
+  <data key="d6">pengecualian</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="pasal 1 ayat (3) uu darurat nomor 12 tahun 1951" target="bahan-bahan peledak">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 1 ayat (3) mendefinisikan Bahan-Bahan Peledak.</data>
+  <data key="d6">definisi</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+</edge>
+<edge source="pasal 1 ayat (3) uu darurat nomor 12 tahun 1951" target="ordonnantie tanggal 18 september 1893">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (3) merujuk pada Ordonnantie tanggal 18 September 1893.</data>
+  <data key="d6">rujukan peraturan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+</edge>
+<edge source="pasal 1 ayat (3) uu darurat nomor 12 tahun 1951" target="ordonnantie tanggal 9 mei 1931">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 1 ayat (3) merujuk pada Ordonnantie tanggal 9 Mei 1931.</data>
+  <data key="d6">rujukan peraturan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+</edge>
+<edge source="bahan-bahan peledak" target="munisi">
+  <data key="d4">8.0</data>
+  <data key="d5">Bahan-bahan peledak belum termasuk dalam pengertian munisi.</data>
+  <data key="d6">pengecualian</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+</edge>
+<edge source="pasal 2 ayat (1) uu darurat nomor 12 tahun 1951" target="senjata pemukul, senjata penikam, atau senjata penusuk">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 2 ayat (1) mengatur penguasaan Senjata Pemukul, Senjata Penikam, atau Senjata Penusuk.</data>
+  <data key="d6">objek hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+</edge>
+<edge source="pasal 2 ayat (1) uu darurat nomor 12 tahun 1951" target="hukuman penjara setinggi-tingginya sepuluh tahun">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 2 ayat (1) mengancam Hukuman Penjara Setinggi-tingginya Sepuluh Tahun.</data>
+  <data key="d6">pengenaan sanksi</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0003</data>
+</edge>
+<edge source="pasal 2 ayat (2) uu darurat nomor 12 tahun 1951" target="senjata pemukul">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 2 ayat (2) mendefinisikan pengecualian senjata pemukul.</data>
+  <data key="d6">definisi pengecualian</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="pasal 2 ayat (2) uu darurat nomor 12 tahun 1951" target="senjata penikam">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 2 ayat (2) mendefinisikan pengecualian senjata penikam.</data>
+  <data key="d6">definisi pengecualian</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="pasal 2 ayat (2) uu darurat nomor 12 tahun 1951" target="senjata penusuk">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 2 ayat (2) mendefinisikan pengecualian senjata penusuk.</data>
+  <data key="d6">definisi pengecualian</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="pasal 2 ayat (2) uu darurat nomor 12 tahun 1951" target="barang pertanian">
+  <data key="d4">8.0</data>
+  <data key="d5">Barang pertanian dikecualikan dari definisi senjata.</data>
+  <data key="d6">pengecualian</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="pasal 2 ayat (2) uu darurat nomor 12 tahun 1951" target="pekerjaan rumah tangga">
+  <data key="d4">8.0</data>
+  <data key="d5">Barang untuk pekerjaan rumah tangga dikecualikan dari definisi senjata.</data>
+  <data key="d6">pengecualian</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="pasal 2 ayat (2) uu darurat nomor 12 tahun 1951" target="barang pusaka">
+  <data key="d4">8.0</data>
+  <data key="d5">Barang pusaka dikecualikan dari definisi senjata.</data>
+  <data key="d6">pengecualian</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="pasal 2 ayat (2) uu darurat nomor 12 tahun 1951" target="barang ajaib">
+  <data key="d4">8.0</data>
+  <data key="d5">Barang ajaib dikecualikan dari definisi senjata.</data>
+  <data key="d6">pengecualian</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="pasal 4 ayat (1) uu darurat nomor 12 tahun 1951" target="badan hukum">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 4 ayat (1) mengatur perbuatan badan hukum.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="pasal 4 ayat (1) uu darurat nomor 12 tahun 1951" target="pengurus">
+  <data key="d4">10.0</data>
+  <data key="d5">Hukuman dapat dijatuhkan kepada pengurus badan hukum.</data>
+  <data key="d6">pengenaan hukuman</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="pasal 4 ayat (1) uu darurat nomor 12 tahun 1951" target="wakil setempat">
+  <data key="d4">10.0</data>
+  <data key="d5">Hukuman dapat dijatuhkan kepada wakil setempat badan hukum.</data>
+  <data key="d6">pengenaan hukuman</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="pasal 4 ayat (1) uu darurat nomor 12 tahun 1951" target="pasal 4 ayat (2) uu darurat nomor 12 tahun 1951">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 4 ayat (2) merujuk pada ayat (1).</data>
+  <data key="d6">rujukan pasal</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="pasal 5 ayat (1) uu darurat nomor 12 tahun 1951" target="barang atau bahan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 5 ayat (1) mengatur perampasan barang atau bahan.</data>
+  <data key="d6">pengaturan perampasan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="pasal 5 ayat (1) uu darurat nomor 12 tahun 1951" target="si-tertuduh">
+  <data key="d4">9.0</data>
+  <data key="d5">Barang dapat dirampas meskipun bukan kepunyaan si-tertuduh.</data>
+  <data key="d6">perampasan barang</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0004</data>
+</edge>
+<edge source="pasal 5 ayat (1) uu darurat nomor 12 tahun 1951" target="barang-barang atau bahan-bahan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 5 ayat (1) mengatur perampasan barang-barang atau bahan-bahan.</data>
+  <data key="d6">pengaturan objek</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+</edge>
+<edge source="pasal 5 ayat (2) uu darurat nomor 12 tahun 1951" target="barang-barang atau bahan-bahan">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 5 ayat (2) mengatur perusakan barang-barang atau bahan-bahan.</data>
+  <data key="d6">pengaturan objek</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+</edge>
+<edge source="pasal 5 ayat (2) uu darurat nomor 12 tahun 1951" target="menteri pertahanan">
+  <data key="d4">8.0</data>
+  <data key="d5">Pasal 5 ayat (2) menyebutkan peran Menteri Pertahanan.</data>
+  <data key="d6">pihak terkait</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+</edge>
+<edge source="pasal 5 ayat (2) uu darurat nomor 12 tahun 1951" target="kepentingan negara">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 5 ayat (2) mengecualikan perusakan jika untuk kepentingan Negara.</data>
+  <data key="d6">pengecualian</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+</edge>
+<edge source="pasal 6 ayat (1) uu darurat nomor 12 tahun 1951" target="pegawai pengusut">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 6 ayat (1) mengatur penunjukan pegawai pengusut.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+</edge>
+<edge source="pegawai pengusut" target="pasal 6 ayat (2) uu darurat nomor 12 tahun 1951">
+  <data key="d4">9.0</data>
+  <data key="d5">Pasal 6 ayat (2) mengatur hak pegawai pengusut.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+</edge>
+<edge source="pasal 6 ayat (2) uu darurat nomor 12 tahun 1951" target="hak memasuki tempat">
+  <data key="d4">10.0</data>
+  <data key="d5">Pasal 6 ayat (2) memberikan hak memasuki tempat.</data>
+  <data key="d6">pengenaan hak</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+</edge>
+<edge source="hak memasuki tempat" target="alat kekuasaan">
+  <data key="d4">8.0</data>
+  <data key="d5">Pegawai pengusut dapat meminta bantuan alat kekuasaan jika dihalangi.</data>
+  <data key="d6">sarana bantuan</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0005</data>
+</edge>
+<edge source="pasal 6 uu darurat nomor 12 tahun 1951" target="setiap orang">
+  <data key="d4">5.0</data>
+  <data key="d5">Pasal 6 berkaitan dengan pengetahuan setiap orang terhadap undang-undang.</data>
+  <data key="d6">subjek hukum</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+</edge>
+<edge source="setiap orang" target="lembaran negara republik indonesia">
+  <data key="d4">8.0</data>
+  <data key="d5">Setiap orang dapat mengetahui undang-undang melalui Lembaran Negara Republik Indonesia.</data>
+  <data key="d6">media informasi</data>
+  <data key="d7">UU_Darurat_12_Tahun_1951__chunk-0006</data>
+</edge>
+</graph></graphml>

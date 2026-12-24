@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-22T18:48:37.855939",
+  "mode": "flat_1_layer_per_dokumen",
+  "dokumen": "UU_Nomor_1_Tahun_2023",
+  "doc_title": "UU Nomor 1 Tahun 2023",
+  "doc_canonical_id": "uu nomor 1 tahun 2023",
+  "llm_model": "gemma4:12b",
+  "embed_model": "bge-m3:latest",
+  "total_chunks": 446,
+  "total_nodes": 3306,
+  "total_edges": 6073,
+  "isolated_nodes": 0,
+  "sum_chunk_llm_seconds": 38641.82
+}

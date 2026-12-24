@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-12-24T13:42:46.112350",
+  "mode": "flat_1_layer_per_dokumen",
+  "dokumen": "PERMEN_KELAUTAN_PERIKANAN_5_Tahun_2005",
+  "doc_title": "Permen KP Nomor 5 Tahun 2005",
+  "doc_canonical_id": "permen kp nomor 5 tahun 2005",
+  "llm_model": "gemma3:12b",
+  "embed_model": "bge-m3:latest",
+  "total_chunks": 21,
+  "total_nodes": 216,
+  "total_edges": 271,
+  "isolated_nodes": 0,
+  "duration_seconds": 132.8,
+  "duration_minutes": 2.21
+}
